@@ -44,6 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'otros':       'Anime',
     'futbol':      'Fútbol',
     'f1':          'F1',
+    'motogp':      'MotoGP',
     'politica':    'Política'
   };
   const productoDialog = document.getElementById('productoDialog');

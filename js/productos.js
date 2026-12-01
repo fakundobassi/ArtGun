@@ -81,7 +81,7 @@ const PRODUCTOS = [
     descripcion: "Arte digital de Gohan Super Saiyan 2 en su mítica transformación. Colores intensos y composición dinámica.",
     categoria: "otros",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/optimizadas/productos/gohan enojado 3.webp",
+    imagenPrincipal: "img/optimizadas/productos/gohan se enoja_3.webp",
     imagenSecundaria: "img/optimizadas/productos/gohan enojado.webp",
     disponible: true
   },
@@ -452,6 +452,76 @@ const PRODUCTOS = [
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
     imagenPrincipal: "img/optimizadas/productos/senna3.webp",
     imagenSecundaria: "img/optimizadas/productos/senna.webp",
+    disponible: true
+  },
+  {
+    id: 43,
+    nombre: "El Cilindro — Racing Club",
+    descripcion: "Ilustración del Estadio Presidente Perón, El Cilindro, hogar de Racing Club en Avellaneda.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/El_Cilindro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/El_Cilindro.webp",
+    disponible: true
+  },
+  {
+    id: 44,
+    nombre: "Marc Márquez",
+    descripcion: "Póster de Marc Márquez sobre su motocicleta, con una composición deportiva en tonos rojos.",
+    categoria: "motogp",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Marc_Marquez 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Marc_Marquez.webp",
+    disponible: true
+  },
+  {
+    id: 45,
+    nombre: "MotoGP — Número 46",
+    descripcion: "Diseño de motociclismo inspirado en el icónico número 46 y los colores de carrera.",
+    categoria: "motogp",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/MotoGP_46 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/MotoGP_46.webp",
+    disponible: true
+  },
+  {
+    id: 46,
+    nombre: "Valentino Rossi — 46",
+    descripcion: "Póster de Valentino Rossi y su número 46, con colores vibrantes inspirados en su trayectoria.",
+    categoria: "motogp",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Valentino Rossi 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Valentino Rossi.webp",
+    disponible: true
+  },
+  {
+    id: 47,
+    nombre: "Fórmula 1 — Racing Lineup",
+    descripcion: "Póster de Fórmula 1 con una colección de monoplazas y el icónico trazado rojo.",
+    categoria: "f1",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Póster Formula 1 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Póster Formula 1.webp",
+    disponible: true
+  },
+  {
+    id: 48,
+    nombre: "Marc Márquez — Ducati Lenovo",
+    descripcion: "Póster de Marc Márquez con su indumentaria y motocicleta Ducati en una composición roja.",
+    categoria: "motogp",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/mar marquez 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/mar marque.webp",
+    disponible: true
+  },
+  {
+    id: 49,
+    nombre: "Diego Maradona — El Pibe de Oro",
+    descripcion: "Homenaje a Diego Maradona con la camiseta argentina, el número 10 y una ilustración de su carrera.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/dmaradona 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/dmaradona.webp",
     disponible: true
   }
 ];
