@@ -42,7 +42,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const CATEGORIAS_LABELS = {
     'cine-musica': 'Música',
     'otros':       'Anime',
-    'deportes':    'Deportes',
+    'futbol':      'Fútbol',
+    'f1':          'F1',
     'politica':    'Política'
   };
   const productoDialog = document.getElementById('productoDialog');
