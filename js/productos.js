@@ -353,5 +353,105 @@ const PRODUCTOS = [
     imagenPrincipal: "img/optimizadas/productos/nirvana 3.webp",
     imagenSecundaria: "img/optimizadas/productos/nirvana 1.webp",
     disponible: true
+  },
+  {
+    id: 33,
+    nombre: "Charly García — 1949-2025",
+    descripcion: "Homenaje ilustrado a Charly García que recorre distintas etapas y discos de su carrera.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Charly García 1949 - 2025 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Charly García 1949 - 2025 1.webp",
+    disponible: true
+  },
+  {
+    id: 34,
+    nombre: "Monza — Gran Premio de Italia",
+    descripcion: "Póster del Autódromo Nacional de Monza con el trazado y datos históricos del circuito.",
+    categoria: "deportes",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Monza 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Monza 1.webp",
+    disponible: true
+  },
+  {
+    id: 35,
+    nombre: "Oktubre — Patricio Rey y sus Redonditos de Ricota",
+    descripcion: "Homenaje al álbum Oktubre, con su arte icónico y referencias a las canciones del disco.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Oktubre 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Oktubre 1.webp",
+    disponible: true
+  },
+  {
+    id: 36,
+    nombre: "Sex Pistols — Never Mind the Bollocks",
+    descripcion: "Póster de Sex Pistols con estética punk, colores vibrantes y letras recortadas.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Sex pistols 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/sex pistols 1.webp",
+    disponible: true
+  },
+  {
+    id: 37,
+    nombre: "AC/DC",
+    descripcion: "Póster de AC/DC con estética de rock clásico y un retrato iluminado por un rayo rojo.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/acdc 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/acdc.webp",
+    disponible: true
+  },
+  {
+    id: 38,
+    nombre: "Ayrton Senna — 1960-1994",
+    descripcion: "Homenaje a Ayrton Senna con un retrato junto a su monoplaza y su historia en la Fórmula 1.",
+    categoria: "deportes",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/ayrton senna 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/ayrton senna.webp",
+    disponible: true
+  },
+  {
+    id: 39,
+    nombre: "24 Horas de Le Mans — 1968",
+    descripcion: "Póster de estilo vintage de las 24 Horas de Le Mans, con autos clásicos y ambiente de época.",
+    categoria: "deportes",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/lemans 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/lemans.webp",
+    disponible: true
+  },
+  {
+    id: 40,
+    nombre: "Mónaco — Grand Prix",
+    descripcion: "Póster del circuito callejero de Mónaco con su trazado y datos históricos.",
+    categoria: "deportes",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/monaco 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/monaco 1.webp",
+    disponible: true
+  },
+  {
+    id: 41,
+    nombre: "Monza — Gran Premio d'Italia Retro",
+    descripcion: "Ilustración retro del Gran Premio de Italia en Monza, con un monoplaza clásico de Ferrari.",
+    categoria: "deportes",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/monza retro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/monza retro.webp",
+    disponible: true
+  },
+  {
+    id: 42,
+    nombre: "Ayrton Senna — McLaren MP4/4",
+    descripcion: "Póster de Ayrton Senna con el McLaren MP4/4 de 1988, en una composición gráfica roja y blanca.",
+    categoria: "deportes",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/senna3.webp",
+    imagenSecundaria: "img/optimizadas/productos/senna.webp",
+    disponible: true
   }
 ];
