@@ -41,6 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const CATEGORIAS_LABELS = {
     'cine-musica': 'Música',
+    'cine':        'Cine',
     'otros':       'Anime',
     'futbol':      'Fútbol',
     'f1':          'F1',

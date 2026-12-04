@@ -8,7 +8,7 @@
  *  - id: número único del producto
  *  - nombre: nombre del cuadro
  *  - descripcion: descripción breve
- *  - categoria: "cine-musica" | "otros"
+ *  - categoria: "cine-musica" | "cine" | "otros"
  *  - variantes: array de objetos { medida, precio, tipo, coloresMarco }
  *  - imagenPrincipal: ruta a la imagen principal (relativa a la raíz)
  *  - imagenSecundaria: ruta a una segunda imagen, si está disponible
@@ -361,7 +361,7 @@ const PRODUCTOS = [
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
     imagenPrincipal: "img/optimizadas/productos/Charly García 1949 - 2025 3.webp",
-    imagenSecundaria: "img/optimizadas/productos/Charly García 1949 - 2025 1.webp",
+    imagenSecundaria: "img/optimizadas/productos/Charly García 1949 - 2025 13.webp",
     disponible: true
   },
   {
@@ -522,6 +522,96 @@ const PRODUCTOS = [
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
     imagenPrincipal: "img/optimizadas/productos/dmaradona 3.webp",
     imagenSecundaria: "img/optimizadas/productos/dmaradona.webp",
+    disponible: true
+  },
+  {
+    id: 50,
+    nombre: "Harry Potter — La Orden del Fénix",
+    descripcion: "Póster inspirado en Harry Potter y la Orden del Fénix, con una escena de duelo mágico.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/HP3.webp",
+    imagenSecundaria: "img/optimizadas/productos/HP.webp",
+    disponible: true
+  },
+  {
+    id: 51,
+    nombre: "Breaking Bad",
+    descripcion: "Póster inspirado en la serie Breaking Bad, con una composición gráfica de alto contraste.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/breakingbad 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/breakingbad.webp",
+    disponible: true
+  },
+  {
+    id: 52,
+    nombre: "Fight Club",
+    descripcion: "Póster inspirado en Fight Club con retrato en blanco y negro y tipografía editorial.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/fight club 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/fight club.webp",
+    disponible: true
+  },
+  {
+    id: 53,
+    nombre: "Harry Potter — Quidditch",
+    descripcion: "Diseño inspirado en el campo de Quidditch de Hogwarts, entre montañas y niebla.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/harry potter Quidditch 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/harry potter Quidditch.webp",
+    disponible: true
+  },
+  {
+    id: 54,
+    nombre: "Harry Potter — Expreso de Hogwarts",
+    descripcion: "Póster inspirado en el Expreso de Hogwarts y el viaje al mundo mágico.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/hptren3.webp",
+    imagenSecundaria: "img/optimizadas/productos/hptren.webp",
+    disponible: true
+  },
+  {
+    id: 55,
+    nombre: "Lionel Messi — Retro",
+    descripcion: "Póster retro de Lionel Messi con la camiseta argentina y el número 10.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/messi retro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/messi retro.webp",
+    disponible: true
+  },
+  {
+    id: 56,
+    nombre: "Racing Club",
+    descripcion: "Póster de Racing Club con el escudo celeste y blanco y una ilustración de El Cilindro.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/racingclub3.webp",
+    imagenSecundaria: "img/optimizadas/productos/racingclub.webp",
+    disponible: true
+  },
+  {
+    id: 57,
+    nombre: "Sex Pistols — Edición maximalista",
+    descripcion: "Póster de Sex Pistols con estética punk, colores intensos y composición maximalista.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/sex pistols maximalista 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/sex pistols maximalista 2.webp",
+    disponible: true
+  },
+  {
+    id: 58,
+    nombre: "The Beatles — Legendary Four",
+    descripcion: "Póster de The Beatles con retratos de la banda y una composición gráfica en amarillo y negro.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/thebeatles 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/thebeatles.webp",
     disponible: true
   }
 ];
