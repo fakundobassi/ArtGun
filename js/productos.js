@@ -601,7 +601,7 @@ const PRODUCTOS = [
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
     imagenPrincipal: "img/optimizadas/productos/sex pistols maximalista 3.webp",
-    imagenSecundaria: "img/optimizadas/productos/sex pistols maximalista 2.webp",
+    imagenSecundaria: "img/optimizadas/productos/sex pistols maximalista.webp",
     disponible: true
   },
   {
@@ -612,6 +612,226 @@ const PRODUCTOS = [
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
     imagenPrincipal: "img/optimizadas/productos/thebeatles 3.webp",
     imagenSecundaria: "img/optimizadas/productos/thebeatles.webp",
+    disponible: true
+  },
+  {
+    id: 59,
+    nombre: "Los Piojos — 3er Arco",
+    descripcion: "Homenaje visual a Los Piojos con una estética rock nacional intensa.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/3r arco los piojos 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/3r arco los piojos.webp",
+    disponible: true
+  },
+  {
+    id: 60,
+    nombre: "Ay Ay Ay — Los Piojos",
+    descripcion: "Póster inspirado en Ay Ay Ay, con la identidad del rock argentino de Los Piojos.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/ay ay ay los piojos 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/ay ay ay los piojos.webp",
+    disponible: true
+  },
+  {
+    id: 61,
+    nombre: "Los Piojos — Ay Ay Ay",
+    descripcion: "Lámina de edición especial inspirada en el álbum Ay Ay Ay de Los Piojos.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/ay ay ay los piojos poster 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/ay ay ay los piojos poster.webp",
+    disponible: true
+  },
+  {
+    id: 62,
+    nombre: "Caballo Azul — Ajedrez",
+    descripcion: "Composición artística de ajedrez con un caballo azul como pieza protagonista.",
+    categoria: "ajedrez",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Caballo azul ajedrez 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Caballo azul ajedrez.webp",
+    disponible: true
+  },
+  {
+    id: 63,
+    nombre: "Gustavo Cerati — Concierto",
+    descripcion: "Homenaje a Gustavo Cerati y la energía de sus conciertos.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Cerati concierto 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Cerati concierto.webp",
+    disponible: true
+  },
+  {
+    id: 64,
+    nombre: "Gustavo Cerati — Neon",
+    descripcion: "Retrato visual de Gustavo Cerati con estética neón y luces eléctricas.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Cerati neon 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Cerati neon.webp",
+    disponible: true
+  },
+  {
+    id: 65,
+    nombre: "Gustavo Cerati — En Tránsito",
+    descripcion: "Póster homenaje a Gustavo Cerati inspirado en viajes, trenes y luces nocturnas.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Cerati tren 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Cerati tren.webp",
+    disponible: true
+  },
+  {
+    id: 66,
+    nombre: "Gustavo Cerati — Siempre es Hoy",
+    descripcion: "Lámina inspirada en la obra de Cerati y el universo visual de Siempre es Hoy.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/cerati siempre es hoy 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/cerati siempre es hoy.webp",
+    disponible: true
+  },
+  {
+    id: 67,
+    nombre: "Ajedrez — Juego de Reyes",
+    descripcion: "Diseño artístico inspirado en el ajedrez y la estrategia.",
+    categoria: "ajedrez",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/chess 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/chess.webp",
+    disponible: true
+  },
+  {
+    id: 68,
+    nombre: "Los Piojos — Civilización",
+    descripcion: "Póster inspirado en la música y la obra visual de Los Piojos.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/civilizacion los piojos 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/civilizacion los piojos.webp",
+    disponible: true
+  },
+  {
+    id: 69,
+    nombre: "David Bowie",
+    descripcion: "Homenaje gráfico al legado musical y visual de David Bowie.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/david bowie cara 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/david bowie cara.webp",
+    disponible: true
+  },
+  {
+    id: 70,
+    nombre: "Interestelar — El Arte del Espacio",
+    descripcion: "Póster inspirado en la aventura espacial y el viaje entre mundos.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/interestelar arte 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/interestelar arte.webp",
+    disponible: true
+  },
+  {
+    id: 71,
+    nombre: "Los Piojos — Póster",
+    descripcion: "Lámina editorial dedicada a Los Piojos y al rock nacional.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/los piojos poster  3.webp",
+    imagenSecundaria: "img/optimizadas/productos/los piojos poster.webp",
+    disponible: true
+  },
+  {
+    id: 72,
+    nombre: "Majin Boo vs Gotenks",
+    descripcion: "Póster de Dragon Ball con el enfrentamiento entre Majin Boo y Gotenks.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/majin boo vs gotenks 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/majin boo vs gotenks.webp",
+    disponible: true
+  },
+  {
+    id: 73,
+    nombre: "Nirvana — Nevermind",
+    descripcion: "Póster inspirado en el álbum Nevermind y la estética del grunge.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Nevermind nirvana 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/nevermind nirvana.webp",
+    disponible: true
+  },
+  {
+    id: 74,
+    nombre: "Oktubre — Póster",
+    descripcion: "Diseño inspirado en el álbum Oktubre y su estética ligada al rock argentino.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/oktubre poster  3.webp",
+    imagenSecundaria: "img/optimizadas/productos/oktubre poster.webp",
+    disponible: true
+  },
+  {
+    id: 75,
+    nombre: "Peón vs Rey",
+    descripcion: "Composición artística de ajedrez que enfrenta al peón con el rey.",
+    categoria: "ajedrez",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/peon vs rey 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/peon vs rey.webp",
+    disponible: true
+  },
+  {
+    id: 76,
+    nombre: "Rey Blanco entre Peones Negros",
+    descripcion: "Póster minimalista inspirado en el contraste dramático del ajedrez.",
+    categoria: "ajedrez",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Rey blanco entre peones negros 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Rey blanco entre peones negros.webp",
+    disponible: true
+  },
+  {
+    id: 77,
+    nombre: "Sombras de Ajedrez",
+    descripcion: "Arte en blanco y negro inspirado en las sombras y formas del ajedrez.",
+    categoria: "ajedrez",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/sombras ajedrez 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/sombras ajedrez.webp",
+    disponible: true
+  },
+  {
+    id: 78,
+    nombre: "Think — Ajedrez",
+    descripcion: "Póster conceptual sobre estrategia, concentración y ajedrez.",
+    categoria: "ajedrez",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/think ajedrez 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/think ajedrez.webp",
+    disponible: true
+  },
+  {
+    id: 79,
+    nombre: "Los Piojos — Paisaje Verde",
+    descripcion: "Póster de Los Piojos con una composición verde de paisaje y ensueño.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Verde paisaje del infierno los piojos3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Verde paisaje del infierno los piojos.webp",
+    disponible: true
+  },
+  {
+    id: 80,
+    nombre: "You vs You — Ajedrez",
+    descripcion: "Póster inspirado en la estrategia y el desafío personal del ajedrez.",
+    categoria: "ajedrez",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/you vs you ajedrez 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/you vs you ajedrez.webp",
     disponible: true
   }
 ];

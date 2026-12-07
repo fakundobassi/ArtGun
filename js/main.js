@@ -43,6 +43,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'cine-musica': 'Música',
     'cine':        'Cine',
     'otros':       'Anime',
+    'ajedrez':     'Ajedrez',
     'futbol':      'Fútbol',
     'f1':          'F1',
     'motogp':      'MotoGP',
