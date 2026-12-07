@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Create optimized WebP copies for local PNG/JPEG assets referenced by the site.
+"""Optimize local raster images as WebP and remove originals after validation.
 
-Run from the repository root with: py scripts\\optimizar_imagenes.py
+Run from the repository root with: py scripts\\optimizar_imagenes.py.
+PDF and vector assets are left untouched.
 """
 
 from pathlib import Path
@@ -23,6 +24,9 @@ IMAGE_REFERENCE = re.compile(
 )
 MAX_DIMENSION = 1920
 WEBP_QUALITY = 82
+SOURCE_IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg"}
+IMAGE_ROOT = ROOT / "img"
+OPTIMIZED_ROOT = IMAGE_ROOT / "optimizadas"
 
 
 def optimized_path(source_path):
@@ -49,6 +53,23 @@ def optimize_image(source, destination):
         image.save(destination, "WEBP", quality=WEBP_QUALITY, method=6)
 
 
+def register_source(sources, output_path, source):
+    existing_source = sources.get(output_path)
+    if existing_source is not None and existing_source != source:
+        raise SystemExit(
+            f"Multiple source images map to {output_path}: "
+            f"{existing_source.relative_to(ROOT)} and {source.relative_to(ROOT)}"
+        )
+    sources[output_path] = source
+
+
+def validate_optimized_image(path):
+    with Image.open(path) as image:
+        if image.format != "WEBP":
+            raise ValueError(f"Expected a WebP image at {path.relative_to(ROOT)}")
+        image.verify()
+
+
 def main():
     contents = {path: path.read_text(encoding="utf-8") for path in SOURCE_FILES if path.is_file()}
     references = {}
@@ -61,9 +82,18 @@ def main():
             if image_path.startswith("img/optimizadas/"):
                 source = source_path_for_optimized(image_path)
                 if source is not None:
-                    sources[output_path] = source
+                    register_source(sources, output_path, source)
             else:
-                sources[output_path] = ROOT / Path(image_path)
+                register_source(sources, output_path, ROOT / Path(image_path))
+
+    for source in IMAGE_ROOT.rglob("*"):
+        if not source.is_file() or OPTIMIZED_ROOT in source.parents:
+            continue
+        if source.suffix.lower() not in SOURCE_IMAGE_EXTENSIONS:
+            continue
+        source_relative = source.relative_to(IMAGE_ROOT).as_posix()
+        output_path = optimized_path(f"img/{source_relative}").as_posix()
+        register_source(sources, output_path, source)
 
     missing_sources = []
     converted = []
@@ -77,6 +107,7 @@ def main():
         if not destination.exists() or source.stat().st_mtime > destination.stat().st_mtime:
             optimize_image(source, destination)
             converted.append(source_path)
+        validate_optimized_image(destination)
         saved_bytes += source.stat().st_size - destination.stat().st_size
 
     if missing_sources:
@@ -93,10 +124,26 @@ def main():
         if updated != content:
             path.write_text(updated, encoding="utf-8", newline="")
 
+    remaining_contents = "\n".join(
+        path.read_text(encoding="utf-8") for path in contents
+    )
+    sources_to_remove = []
+    for source in sources.values():
+        source_reference = source.relative_to(ROOT).as_posix()
+        if source_reference in remaining_contents:
+            raise SystemExit(
+                f"Source image is still referenced and was not removed: {source_reference}"
+            )
+        sources_to_remove.append(source)
+
+    for source in sources_to_remove:
+        source.unlink()
+
     print(
         f"Optimized {len(references)} image references "
         f"({len(converted)} newly converted); "
-        f"saved approximately {saved_bytes / 1024 / 1024:.1f} MB."
+        f"saved approximately {saved_bytes / 1024 / 1024:.1f} MB; "
+        f"removed {len(sources_to_remove)} original images."
     )
 
 

@@ -1843,6 +1843,47 @@ ul {
 }
 
 /* ============================================
+   INSTAGRAM
+   ============================================ */
+.instagram {
+  background: var(--blanco);
+}
+
+.instagram .section-subtitulo a {
+  color: var(--rojo);
+  font-weight: 700;
+}
+
+.instagram .section-subtitulo a:hover {
+  text-decoration: underline;
+}
+
+.instagram-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1080px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.instagram-media {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 540px !important;
+  margin: 0 auto !important;
+  border: 1px solid var(--gris-medio) !important;
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+}
+
+.instagram-accion {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+/* ============================================
    SECCIÓN CONTACTO
    ============================================ */
 .contacto {
@@ -2216,6 +2257,10 @@ ul {
   .marca-grid {
     grid-template-columns: 1fr;
     gap: 48px;
+  }
+
+  .instagram-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .marca-content .section-titulo {
