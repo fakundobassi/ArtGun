@@ -47,7 +47,8 @@ document.addEventListener('DOMContentLoaded', () => {
     'futbol':      'Fútbol',
     'f1':          'F1',
     'motogp':      'MotoGP',
-    'politica':    'Política'
+    'politica':    'Política',
+    'arte':        'Arte & Paisajes'
   };
   const productoDialog = document.getElementById('productoDialog');
   const productoDialogImagen = document.getElementById('productoDialogImagen');

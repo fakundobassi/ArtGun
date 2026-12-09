@@ -8,7 +8,7 @@
  *  - id: número único del producto
  *  - nombre: nombre del cuadro
  *  - descripcion: descripción breve
- *  - categoria: "cine-musica" | "cine" | "otros"
+ *  - categoria: "cine-musica" | "cine" | "otros" | "arte"
  *  - variantes: array de objetos { medida, precio, tipo, coloresMarco }
  *  - imagenPrincipal: ruta a la imagen principal (relativa a la raíz)
  *  - imagenSecundaria: ruta a una segunda imagen, si está disponible
@@ -833,6 +833,126 @@ const PRODUCTOS = [
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
     imagenPrincipal: "img/optimizadas/productos/you vs you ajedrez 3.webp",
     imagenSecundaria: "img/optimizadas/productos/you vs you ajedrez.webp",
+    disponible: true
+  },
+  {
+    id: 81,
+    nombre: "Coliseo Bajo las Estrellas",
+    descripcion: "El Coliseo romano iluminado bajo un cielo estrellado, en una escena nocturna de tonos intensos.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Coliseo Bajo las Estrellas3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Coliseo Bajo las Estrellas.webp",
+    disponible: true
+  },
+  {
+    id: 82,
+    nombre: "Cometa sobre la Cumbre",
+    descripcion: "Un cometa cruza el cielo del atardecer sobre una cumbre nevada.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Cometa sobre la Cumbre3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Cometa sobre la Cumbre.webp",
+    disponible: true
+  },
+  {
+    id: 83,
+    nombre: "Crepúsculo en Fuji",
+    descripcion: "El monte Fuji y una pagoda japonesa al anochecer, en una composición de tonos oscuros.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Crepúsculo en Fuji3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Crepúsculo en Fuji.webp",
+    disponible: true
+  },
+  {
+    id: 84,
+    nombre: "Cumbre Encendida",
+    descripcion: "Una cumbre nevada iluminada por tonos rojizos bajo un cielo nocturno.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Cumbre Encendida3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Cumbre Encendida.webp",
+    disponible: true
+  },
+  {
+    id: 85,
+    nombre: "Entrelazados",
+    descripcion: "Composición abstracta de figuras entrelazadas en tonos cálidos y turquesa.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Entrelazados3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Entrelazados.webp",
+    disponible: true
+  },
+  {
+    id: 86,
+    nombre: "Malvinas desde el Cielo",
+    descripcion: "Vista aérea de las Islas Malvinas en una composición pictórica de tonos azules.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Malvinas desde el Cielo3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Malvinas desde el Cielo.webp",
+    disponible: true
+  },
+  {
+    id: 87,
+    nombre: "Mujer",
+    descripcion: "Retrato artístico de una mujer con una composición de líneas que cubren su mirada.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Mujer3.webp",
+    imagenSecundaria: "img/optimizadas/productos/mujer.webp",
+    disponible: true
+  },
+  {
+    id: 88,
+    nombre: "Ocaso Clásico",
+    descripcion: "Arquitectura clásica bajo la luz cálida del atardecer, en tonos dorados y oscuros.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Ocaso Clásico3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Ocaso Clásico.webp",
+    disponible: true
+  },
+  {
+    id: 89,
+    nombre: "Bosque Peace",
+    descripcion: "Un bosque en penumbra atravesado por rayos de luz, con la palabra Peace en el centro.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/bosque peace3.webp",
+    imagenSecundaria: "img/optimizadas/productos/bosque peace.webp",
+    disponible: true
+  },
+  {
+    id: 90,
+    nombre: "Faro",
+    descripcion: "Un faro encendido junto al mar, reflejado sobre el agua en una escena nocturna.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/faro3.webp",
+    imagenSecundaria: "img/optimizadas/productos/faro.webp",
+    disponible: true
+  },
+  {
+    id: 91,
+    nombre: "Golden Gate",
+    descripcion: "El puente Golden Gate entre la niebla, con tonos cálidos y azules.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/golden gate3.webp",
+    imagenSecundaria: "img/optimizadas/productos/golden gate.webp",
+    disponible: true
+  },
+  {
+    id: 92,
+    nombre: "Van Gogh Empañado",
+    descripcion: "Una composición inspirada en la paleta y las pinceladas de Van Gogh.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/van gogh empañado3.webp",
+    imagenSecundaria: "img/optimizadas/productos/van gogh empañado.webp",
     disponible: true
   }
 ];
