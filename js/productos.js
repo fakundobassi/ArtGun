@@ -15,14 +15,14 @@
  *  - disponible: true | false
  *
  * TIPOS DE MARCO:
- *  - "plastico"   → 30x40 cm · $27.000 · Colores: rojo, azul, blanco, negro
- *  - "enchapado"  → 40x50 cm · $35.000 · Colores: dorado, plateado
+ *  - "plastico"   → 30x40 cm · $28.900 · Colores: rojo, azul, blanco, negro
+ *  - "enchapado"  → 40x50 cm · temporalmente sin stock
  */
 
 const VARIANTES = {
   plastico: {
     medida: "30x40 cm",
-    precio: 27000,
+    precio: 28900,
     tipo: "Marco de plástico",
     coloresMarco: ["Rojo", "Azul", "Blanco", "Negro"]
   },
@@ -30,7 +30,8 @@ const VARIANTES = {
     medida: "40x50 cm",
     precio: 35000,
     tipo: "Marco enchapado",
-    coloresMarco: ["Dorado", "Plateado"]
+    coloresMarco: ["Dorado", "Plateado"],
+    disponible: false
   }
 };
 
@@ -835,3 +836,7 @@ const PRODUCTOS = [
     disponible: true
   }
 ];
+
+PRODUCTOS.forEach(producto => {
+  producto.variantes = producto.variantes.filter(variante => variante.disponible !== false);
+});

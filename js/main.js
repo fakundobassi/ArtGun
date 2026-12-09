@@ -605,13 +605,15 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   function crearTarjetaPersonalizada() {
-    const opciones = Object.entries(VARIANTES).map(([id, variante]) => {
-      const tipoMarco = variante.tipo.replace(/^Marco(?: de)? /i, '');
-      const etiquetaMarco = tipoMarco.charAt(0).toUpperCase() + tipoMarco.slice(1);
-      return `
-        <option value="${id}">${variante.medida.replace(' cm', '')} · ${etiquetaMarco} · ${formatPrecio(variante.precio)}</option>
-      `;
-    }).join('');
+    const opciones = Object.entries(VARIANTES)
+      .filter(([, variante]) => variante.disponible !== false)
+      .map(([id, variante]) => {
+        const tipoMarco = variante.tipo.replace(/^Marco(?: de)? /i, '');
+        const etiquetaMarco = tipoMarco.charAt(0).toUpperCase() + tipoMarco.slice(1);
+        return `
+          <option value="${id}">${variante.medida.replace(' cm', '')} · ${etiquetaMarco} · ${formatPrecio(variante.precio)}</option>
+        `;
+      }).join('');
 
     return `
       <article class="producto-card personalizado-card fade-in">
