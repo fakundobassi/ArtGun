@@ -8,7 +8,7 @@
  *  - id: número único del producto
  *  - nombre: nombre del cuadro
  *  - descripcion: descripción breve
- *  - categoria: "cine-musica" | "cine" | "otros" | "arte"
+ *  - categoria: "cine-musica" | "cine" | "otros" | "ajedrez" | "futbol" | "f1" | "motogp" | "politica" | "arte"
  *  - variantes: array de objetos { medida, precio, tipo, coloresMarco }
  *  - imagenPrincipal: ruta a la imagen principal (relativa a la raíz)
  *  - imagenSecundaria: ruta a una segunda imagen, si está disponible
@@ -953,6 +953,206 @@ const PRODUCTOS = [
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
     imagenPrincipal: "img/optimizadas/productos/van gogh empañado3.webp",
     imagenSecundaria: "img/optimizadas/productos/van gogh empañado.webp",
+    disponible: true
+  },
+  {
+    id: 93,
+    nombre: "Boca — El Corazón del Templo",
+    descripcion: "Homenaje a Boca Juniors y a la pasión de la Bombonera, con sus colores azul y oro.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Boca El Corazón del Templo 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Boca El Corazón del Templo.webp",
+    disponible: true
+  },
+  {
+    id: 94,
+    nombre: "Gladiator — Sun & Arena",
+    descripcion: "Póster inspirado en Gladiator, con una escena épica en tonos cálidos.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Gladiator – Sun & Arena 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Gladiator – Sun & Arena.webp",
+    disponible: true
+  },
+  {
+    id: 95,
+    nombre: "Lewis Hamilton — Siete Veces Campeón",
+    descripcion: "Retrato de Lewis Hamilton con su casco de Mercedes-AMG y un homenaje a sus siete títulos.",
+    categoria: "f1",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Hamilton Siete Veces Campeón 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Hamilton Siete Veces Campeón.webp",
+    disponible: true
+  },
+  {
+    id: 96,
+    nombre: "Miedo y asco en Las Vegas — Clásico",
+    descripcion: "Diseño inspirado en la película Miedo y asco en Las Vegas, con sus protagonistas.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Locura y panico en las vegas 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Locura y panico en las vegas.webp",
+    disponible: true
+  },
+  {
+    id: 97,
+    nombre: "Miedo y asco en Las Vegas — A toda velocidad",
+    descripcion: "Una escena inspirada en la película, con uno de sus protagonistas a bordo de un convertible.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/locura y panico en las vegas - auto3.webp",
+    imagenSecundaria: "img/optimizadas/productos/locura y panico en las vegas - auto.webp",
+    disponible: true
+  },
+  {
+    id: 98,
+    nombre: "Maradona — Pura Magia",
+    descripcion: "Diego Maradona ejecutando una volea con la camiseta argentina.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Maradona Pura Magia3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Maradona Pura Magia.webp",
+    disponible: true
+  },
+  {
+    id: 99,
+    nombre: "American Psycho — Rojo",
+    descripcion: "Retrato de Patrick Bateman en una composición gráfica de alto contraste.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Psycho 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Psycho.webp",
+    disponible: true
+  },
+  {
+    id: 100,
+    nombre: "The Odyssey — Nolan’s Epic",
+    descripcion: "Diseño inspirado en la película The Odyssey, con una composición de tonos oscuros.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/The Odyssey – Nolan’s Epic 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/The Odyssey – Nolan’s Epic.webp",
+    disponible: true
+  },
+  {
+    id: 101,
+    nombre: "The Wolf of Wall Street — Edición Motivacional",
+    descripcion: "Diseño inspirado en The Wolf of Wall Street, en una edición de estilo motivacional.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/The Wolf of Wall Street (Edición Motivacional) 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/The Wolf of Wall Street (Edición Motivacional).webp",
+    disponible: true
+  },
+  {
+    id: 102,
+    nombre: "Ajedrez Distorsionado",
+    descripcion: "Tablero de ajedrez distorsionado en tonos azules, con las piezas en primer plano.",
+    categoria: "ajedrez",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/ajedrez distorsionado 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/ajedrez distorsionado.webp",
+    disponible: true
+  },
+  {
+    id: 103,
+    nombre: "Diego Maradona — USA 94",
+    descripcion: "Retrato de Diego Maradona con la camiseta argentina durante el Mundial de 1994.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/diegocara 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/diego ara.webp",
+    disponible: true
+  },
+  {
+    id: 104,
+    nombre: "Diego Maradona — Legado Eterno",
+    descripcion: "Homenaje gráfico a Diego Maradona y a su legado en el fútbol.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/diego v2 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/diego v2.webp",
+    disponible: true
+  },
+  {
+    id: 105,
+    nombre: "Interestelar — Un Mundo Distante",
+    descripcion: "Diseño inspirado en Interestelar, entre paisajes terrestres y un cielo cósmico.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/interesetelar 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/interesetelar.webp",
+    disponible: true
+  },
+  {
+    id: 106,
+    nombre: "Messi — GOAT",
+    descripcion: "Homenaje a Lionel Messi y su trayectoria, presentado con el lema GOAT.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/messi goat 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/messi goat.webp",
+    disponible: true
+  },
+  {
+    id: 107,
+    nombre: "Pulp Fiction — Desde Abajo",
+    descripcion: "Composición gráfica inspirada en Pulp Fiction, con una perspectiva baja.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/pulp fiction desde abajo 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/pulp fiction desde abajo.webp",
+    disponible: true
+  },
+  {
+    id: 108,
+    nombre: "Pulp Fiction — Retro",
+    descripcion: "Diseño alternativo de Pulp Fiction con una estética retro.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/pulp fiction retro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/pulp fiction retro.webp",
+    disponible: true
+  },
+  {
+    id: 109,
+    nombre: "Pulp Fiction — Versión 1",
+    descripcion: "Una reinterpretación gráfica de Pulp Fiction.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/pulp fiction version 1 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/pulp fiction version 1.webp",
+    disponible: true
+  },
+  {
+    id: 110,
+    nombre: "Pulp Fiction — Versión 2",
+    descripcion: "Otra versión del diseño inspirado en Pulp Fiction.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/pulp fiction version 2 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/pulp fiction version 2.webp",
+    disponible: true
+  },
+  {
+    id: 111,
+    nombre: "Se7en",
+    descripcion: "Diseño de tonos oscuros inspirado en el thriller Se7en.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/se7en3.webp",
+    imagenSecundaria: "img/optimizadas/productos/se7en.webp",
+    disponible: true
+  },
+  {
+    id: 112,
+    nombre: "El Resplandor — The Shining",
+    descripcion: "Diseño inspirado en la película de terror The Shining.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/the shinning 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/the shinning.webp",
     disponible: true
   }
 ];
