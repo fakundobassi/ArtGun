@@ -2349,6 +2349,10 @@ ul {
    RESPONSIVE — MÓVIL
    ============================================ */
 @media (max-width: 640px) {
+  .producto-info .variante-colores {
+    display: none;
+  }
+
   .producto-badge {
     top: 8px;
     left: 8px;

@@ -246,6 +246,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const variantePrimaria = producto.variantes[0];
     const colorInicial = variantePrimaria.coloresMarco[0];
     const imagenes = obtenerImagenesProducto(producto);
+    const esVistaMovil = window.matchMedia('(max-width: 640px)').matches;
 
     return `
       <article
@@ -312,7 +313,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <button
           type="button"
           class="btn btn-primary btn-carrito-full producto-agregar"
-          aria-label="Agregar ${producto.nombre} al carrito"
+          aria-label="${esVistaMovil ? `Elegir marco para ${producto.nombre}` : `Agregar ${producto.nombre} al carrito`}"
         >
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <path d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"/>
@@ -320,7 +321,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <circle cx="18" cy="21" r="1"/>
           </svg>
           <span class="producto-cta-completo">Agregar al carrito</span>
-          <span class="producto-cta-movil">Agregar</span>
+          <span class="producto-cta-movil">Elegir marco</span>
         </button>
 
       </article>
@@ -432,11 +433,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const producto = PRODUCTOS.find(item => String(item.id) === tarjeta.dataset.id);
     if (producto && event.target.closest('.producto-agregar')) {
-      agregarAlCarrito(
-        producto,
-        Number(tarjeta.dataset.varianteSeleccionada || 0),
-        tarjeta.dataset.colorSeleccionado
-      );
+      if (window.matchMedia('(max-width: 640px)').matches) {
+        abrirDetalleProducto(producto, tarjeta);
+      } else {
+        agregarAlCarrito(
+          producto,
+          Number(tarjeta.dataset.varianteSeleccionada || 0),
+          tarjeta.dataset.colorSeleccionado
+        );
+      }
       event.stopPropagation();
       return;
     }
