@@ -1154,6 +1154,320 @@ const PRODUCTOS = [
     imagenPrincipal: "img/optimizadas/productos/the shinning 3.webp",
     imagenSecundaria: "img/optimizadas/productos/the shinning.webp",
     disponible: true
+  },
+  {
+    id: 113,
+    nombre: "Boca — Curva Azul y Oro",
+    descripcion: "Una composición azul y dorada inspirada en Boca Juniors y la identidad de La Bombonera.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Boca - Curva Azul y Oro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Boca - Curva Azul y Oro.webp",
+    disponible: true
+  },
+  {
+    id: 114,
+    nombre: "Boca — Dibujo Azul y Oro",
+    descripcion: "Ilustración con los colores tradicionales de Boca Juniors y detalles editoriales.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Boca - Dibujo azul y oro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Boca - Dibujo azul y oro.webp",
+    disponible: true
+  },
+  {
+    id: 115,
+    nombre: "Boca — Fiesta en La Bombonera",
+    descripcion: "La energía de una noche en La Bombonera convertida en una lámina deportiva.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Boca - Fiesta en La Bombonera 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Boca - Fiesta en La Bombonera.webp",
+    disponible: true
+  },
+  {
+    id: 116,
+    nombre: "Boca — Paredes y la Copa",
+    descripcion: "Homenaje artístico al fútbol argentino con Boca, sus colores y una copa.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Boca - Paredes y la copa 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Boca - Paredes y la copa.webp",
+    disponible: true
+  },
+  {
+    id: 117,
+    nombre: "Boca — Paredes y la Copa Azul y Oro",
+    descripcion: "Una edición azul y dorada dedicada a la copa y a la pasión xeneize.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Boca - Paredes y la copa Azul y Oro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Boca - Paredes y la copa Azul y Oro.webp",
+    disponible: true
+  },
+  {
+    id: 118,
+    nombre: "Boca — Sombra Xeneize",
+    descripcion: "Composición oscura con siluetas, estadio y la identidad azul y oro.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Boca - Sombra Xeneize 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Boca - Sombra Xeneize.webp",
+    disponible: true
+  },
+  {
+    id: 119,
+    nombre: "Boca — Topo Gigio",
+    descripcion: "Una reinterpretación de Boca Juniors con estética gráfica divertida y reconocible.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Boca - Topo gigio 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Boca - Topo gigio.webp",
+    disponible: true
+  },
+  {
+    id: 120,
+    nombre: "Boca — Vía Láctea sobre el Templo",
+    descripcion: "La noche celeste de La Bombonera bajo una vía láctea en una escena cósmica.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Boca – Vía Láctea sobre el Templo.webp",
+    disponible: true
+  },
+  {
+    id: 121,
+    nombre: "Callejón Oasis",
+    descripcion: "Paisaje surrealista de un oasis oculto entre calles y arquitectura cálida.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Callejón Oasis 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Callejón Oasis.webp",
+    disponible: true
+  },
+  {
+    id: 122,
+    nombre: "Cielos de Arena",
+    descripcion: "Una postal desértica atravesada por arena, luz y cielos de tonos intensos.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Cielos de Arena 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Cielos de Arena.webp",
+    disponible: true
+  },
+  {
+    id: 123,
+    nombre: "Django — Edición Invernal",
+    descripcion: "Póster inspirado en Django con una estética invernal y cinematográfica.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Django Sin Cadenas (Edición Invernal).webp",
+    disponible: true
+  },
+  {
+    id: 124,
+    nombre: "Jordan — Suspensión Clásica",
+    descripcion: "Homenaje al baloncesto clásico con Michael Jordan y una composición aérea.",
+    categoria: "basquet",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Jordan - Suspensión Clásica  3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Jordan - Suspensión Clásica.webp",
+    disponible: true
+  },
+  {
+    id: 125,
+    nombre: "La Bombonera — Templo del Fútbol",
+    descripcion: "Lámina dedicada a La Bombonera como uno de los templos más reconocibles del fútbol.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/La Bombonera_ Templo del Fútbol 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/La Bombonera_ Templo del Fútbol.webp",
+    disponible: true
+  },
+  {
+    id: 126,
+    nombre: "Maradona — La Diez en Azul y Oro",
+    descripcion: "Homenaje a Diego Maradona con los colores de Boca, la camiseta azul y oro y su legado.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Maradona – La Diez en Azul y Oro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Maradona – La Diez en Azul y Oro.webp",
+    disponible: true
+  },
+  {
+    id: 127,
+    nombre: "Messi — Celebración",
+    descripcion: "Lionel Messi festejando con la Selección Argentina en una composición vibrante.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Messi - Celebracion.webp",
+    disponible: true
+  },
+  {
+    id: 128,
+    nombre: "Messi — Entre Rivales",
+    descripcion: "Lionel Messi rodeado de rivales en una composición deportiva de alto contraste.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Messi – Entre Rivales 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Messi – Entre Rivales.webp",
+    disponible: true
+  },
+  {
+    id: 129,
+    nombre: "Messi — Equilibrio B&N",
+    descripcion: "Retrato monocromático de Lionel Messi donde la elegancia convive con el dinamismo.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Messi – Equilibrio B&N 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Messi – Equilibrio B&N.webp",
+    disponible: true
+  },
+  {
+    id: 130,
+    nombre: "Messi — Sol de Mayo",
+    descripcion: "Lionel Messi junto a los símbolos de Argentina y el Sol de Mayo.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Messi – Sol de Mayo 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Messi – Sol de Mayo.webp",
+    disponible: true
+  },
+  {
+    id: 131,
+    nombre: "Multiverso del Diez — Messi",
+    descripcion: "Lionel Messi recreado en distintos universos visuales alrededor del número 10.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Multiverso del Diez – Messi 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Multiverso del Diez – Messi.webp",
+    disponible: true
+  },
+  {
+    id: 132,
+    nombre: "Patricio Rey — Homenaje a Mi Genio Amor",
+    descripcion: "Lámina homenaje al legado de Patricio Rey y los Redonditos de Ricota.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Patricio Rey (Homenaje a Mi Genio Amor) 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Patricio Rey (Homenaje a Mi Genio Amor).webp",
+    disponible: true
+  },
+  {
+    id: 133,
+    nombre: "Patricio Rey — Oktubre Manifiesto",
+    descripcion: "Diseño inspirado en Oktubre y la iconografía del rock nacional argentino.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Patricio Rey – Oktubre Manifiesto 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Patricio Rey – Oktubre Manifiesto.webp",
+    disponible: true
+  },
+  {
+    id: 134,
+    nombre: "Pink Floyd — Dark Side Prism",
+    descripcion: "Interpretación gráfica de Dark Side of the Moon basada en luz, prisma y geometría.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Pink Floyd – Dark Side Prism 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Pink Floyd – Dark Side Prism.webp",
+    disponible: true
+  },
+  {
+    id: 135,
+    nombre: "San Lorenzo — Bandera",
+    descripcion: "Homenaje a San Lorenzo y a su hinchada con una bandera azulgrana.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/San lorenz-  bandera 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/San lorenz- bandera.webp",
+    disponible: true
+  },
+  {
+    id: 136,
+    nombre: "San Lorenzo — Collage",
+    descripcion: "Collage azulgrana dedicado a la historia y símbolos de San Lorenzo.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/San lorenz- collage 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/San lorenz- collage.webp",
+    disponible: true
+  },
+  {
+    id: 137,
+    nombre: "San Lorenzo — Escudo Derretido",
+    descripcion: "El escudo de San Lorenzo reinterpretado con una composición azulgrana derretida.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/San lorenz- escudo derretido 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/San lorenz- Escudo derretido.webp",
+    disponible: true
+  },
+  {
+    id: 138,
+    nombre: "San Lorenzo — Hinchada",
+    descripcion: "La pasión de la hinchada azulgrana representada en una escena de estadio.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/San lorenz- hinchada 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/San lorenz- hinchada.webp",
+    disponible: true
+  },
+  {
+    id: 139,
+    nombre: "San Lorenzo — Nuevo Gasómetro",
+    descripcion: "Homenaje al Nuevo Gasómetro y a la historia futbolística de San Lorenzo.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/San lorenz- nuevo gasometro.webp",
+    disponible: true
+  },
+  {
+    id: 140,
+    nombre: "Selección Argentina — Campeones del Mundo",
+    descripcion: "La Selección Argentina campeona del mundo celebrada en una lámina celeste y blanca.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Selección Argentina – Campeones del Mundo 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Selección Argentina – Campeones del Mundo.webp",
+    disponible: true
+  },
+  {
+    id: 141,
+    nombre: "The Beatles — Yellow Submarine Psicodélico",
+    descripcion: "Diseño psicodélico inspirado en The Beatles y el universo de Yellow Submarine.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/The Beatles – Yellow Submarine Psicodélico 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/The Beatles – Yellow Submarine Psicodélico.webp",
+    disponible: true
+  },
+  {
+    id: 142,
+    nombre: "Vuelo 23 — Jordan",
+    descripcion: "Lámina inspirada en Michael Jordan, el vuelo y la estética del baloncesto clásico.",
+    categoria: "basquet",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Vuelo 23 - Jordan  3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Vuelo 23 - Jordan.webp",
+    disponible: true
+  },
+  {
+    id: 143,
+    nombre: "Boca — Vía Láctea sobre el Templo",
+    descripcion: "La noche de La Bombonera iluminada por el cielo y una vía láctea.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Boca – Vía Láctea sobre e3l Templo.webp",
+    disponible: true
+  },
+  {
+    id: 144,
+    nombre: "San Lorenzo — Escudo Editorial",
+    descripcion: "El escudo azulgrana presentado con una estética editorial y envolvente.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/San lorenz- escudo derretido 3.webp",
+    disponible: true
   }
 ];
 

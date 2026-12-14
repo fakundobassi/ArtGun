@@ -48,6 +48,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'f1':          'F1',
     'motogp':      'MotoGP',
     'politica':    'Política',
+    'basquet':     'Básquet',
     'arte':        'Arte & Paisajes'
   };
   const productoDialog = document.getElementById('productoDialog');
