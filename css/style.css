@@ -727,6 +727,40 @@ ul {
   gap: 32px 24px;
 }
 
+.catalogo-ver-mas-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 48px;
+}
+
+.catalogo-ver-mas {
+  min-width: 180px;
+  background: var(--negro);
+  color: var(--blanco);
+  border: 2px solid var(--negro);
+  border-radius: 0;
+}
+
+.catalogo-ver-mas:hover {
+  background: var(--rojo);
+  border-color: var(--rojo);
+  transform: translateY(-2px);
+}
+
+.catalogo-ver-mas[hidden] {
+  display: none;
+}
+
+.catalogo-progreso {
+  min-height: 18px;
+  color: var(--gris-texto);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 /* --- Tarjeta de Producto --- */
 .producto-card {
   display: flex;

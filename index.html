@@ -26,7 +26,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- CSS -->
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=175">
 </head>
 <body>
 
@@ -265,6 +265,16 @@
           aria-live="polite"
         >
           <!-- Los productos se renderizan dinámicamente desde productos.js -->
+        </div>
+
+        <div class="catalogo-ver-mas-wrap">
+          <button id="catalogoVerMas" class="btn catalogo-ver-mas" type="button" aria-label="Mostrar más productos">
+            VER MÁS
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M12 5v14M5 12h14"/>
+            </svg>
+          </button>
+          <p id="catalogoProgreso" class="catalogo-progreso" aria-live="polite"></p>
         </div>
 
       </div>
@@ -703,8 +713,8 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="js/productos.js?v=174"></script>
-  <script src="js/main.js?v=174"></script>
+  <script src="js/productos.js?v=175"></script>
+  <script src="js/main.js?v=175"></script>
   <script async src="https://www.instagram.com/embed.js"></script>
 
 </body>

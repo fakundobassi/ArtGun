@@ -36,6 +36,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const grid = document.getElementById('productosGrid');
   let categoriaActiva = 'todos';
   let textoBusqueda = '';
+  const CANTIDAD_INICIAL_PRODUCTOS = 12;
+  const CANTIDAD_EXTRA_PRODUCTOS = 12;
+  let cantidadVisibleProductos = CANTIDAD_INICIAL_PRODUCTOS;
   let imagenPersonalizada = null;
   let urlImagenPersonalizada = '';
 
@@ -802,6 +805,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const busquedaPersonalizada = /personal|imagen|foto|tu cuadro/.test(textoBusqueda.toLowerCase());
     const mostrarPersonalizada = !textoBusqueda || busquedaPersonalizada;
+    const cantidadActual = Math.min(cantidadVisibleProductos, productosFiltrados.length);
+    const productosVisibles = productosFiltrados.slice(0, cantidadActual);
+    const botonVerMas = document.getElementById('catalogoVerMas');
+    const progresoCatalogo = document.getElementById('catalogoProgreso');
 
     if (productosFiltrados.length === 0 && !mostrarPersonalizada) {
       grid.innerHTML = `
@@ -811,12 +818,20 @@ document.addEventListener('DOMContentLoaded', () => {
           <p>No encontramos cuadros que coincidan con tu búsqueda.<br>Intentá con otro término o categoría.</p>
         </div>
       `;
+      botonVerMas.hidden = true;
+      progresoCatalogo.textContent = '';
       return;
     }
 
-    grid.innerHTML = productosFiltrados.map(crearTarjetaProducto).join('') +
+    grid.innerHTML = productosVisibles.map(crearTarjetaProducto).join('') +
       (mostrarPersonalizada ? crearTarjetaPersonalizada() : '');
     actualizarTarjetaPersonalizada();
+
+    const quedanMas = cantidadActual < productosFiltrados.length;
+    botonVerMas.hidden = !quedanMas;
+    progresoCatalogo.textContent = quedanMas
+      ? `Mostrando ${cantidadActual} de ${productosFiltrados.length} productos`
+      : `Mostrando ${productosFiltrados.length} productos`;
 
     requestAnimationFrame(() => {
       grid.querySelectorAll('.fade-in').forEach((el, i) => {
@@ -826,6 +841,11 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  document.getElementById('catalogoVerMas').addEventListener('click', () => {
+    cantidadVisibleProductos += CANTIDAD_EXTRA_PRODUCTOS;
+    renderizarProductos();
+  });
+
   /* =============================
      FILTROS
      ============================= */
@@ -834,6 +854,7 @@ document.addEventListener('DOMContentLoaded', () => {
       document.querySelectorAll('.filtro-btn').forEach(b => b.classList.remove('activo'));
       btn.classList.add('activo');
       categoriaActiva = btn.dataset.categoria;
+      cantidadVisibleProductos = CANTIDAD_INICIAL_PRODUCTOS;
       renderizarProductos();
     });
   });
@@ -848,6 +869,7 @@ document.addEventListener('DOMContentLoaded', () => {
     clearTimeout(debounceTimer);
     debounceTimer = setTimeout(() => {
       textoBusqueda = e.target.value.trim();
+      cantidadVisibleProductos = CANTIDAD_INICIAL_PRODUCTOS;
       renderizarProductos();
     }, 280);
   });
