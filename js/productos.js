@@ -1468,6 +1468,306 @@ const PRODUCTOS = [
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
     imagenPrincipal: "img/optimizadas/productos/San lorenz- escudo derretido 3.webp",
     disponible: true
+  },
+  {
+    id: 145,
+    nombre: "Airbag — Energía en Vivo",
+    descripcion: "Airbag en escena, con una composición energética inspirada en el rock argentino.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Airbag - Energía en Vivo.jpeg",
+    imagenSecundaria: "img/productos/Airbag - Energía en Vivo.jpg",
+    disponible: true
+  },
+  {
+    id: 146,
+    nombre: "Airbag — Guido Sardelli",
+    descripcion: "Retrato musical de Guido Sardelli con estética de póster y escenario.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Airbag - Guido Sardelli 3.jpeg",
+    imagenSecundaria: "img/productos/Airbag - Guido Sardelli.jpg",
+    disponible: true
+  },
+  {
+    id: 147,
+    nombre: "Airbag — Máscara Roja",
+    descripcion: "Retrato de Airbag con máscaras rojas y una estética intensa de póster.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Airbag - Máscara Roja 3.jpeg",
+    imagenSecundaria: "img/productos/Airbag - Máscara Roja.jpg",
+    disponible: true
+  },
+  {
+    id: 148,
+    nombre: "Airbag — Noche en el Escenario",
+    descripcion: "Airbag iluminado por las luces del escenario en una composición nocturna.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Airag - Noche en el Escenario 3.jpeg",
+    imagenSecundaria: "img/productos/Airbag - Noche en el Escenario.jpg",
+    disponible: true
+  },
+  {
+    id: 149,
+    nombre: "Airbag — Pato Sardelli v1",
+    descripcion: "Retrato editorial de Pato Sardelli con estética urbana y contemporánea.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Airbag - Pato Sardelli v1 3.jpeg",
+    imagenSecundaria: "img/productos/Airbag - Pato Sardelli v1.jpg",
+    disponible: true
+  },
+  {
+    id: 150,
+    nombre: "Airbag — Pato Sardelli v2",
+    descripcion: "Nueva edición fotográfica de Pato Sardelli con una composición de concierto.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Airbag - Pato Sardelli v2 3.jpeg",
+    imagenSecundaria: "img/productos/Airbag - Pato Sardelli v2.jpg",
+    disponible: true
+  },
+  {
+    id: 151,
+    nombre: "Airbag — Patricio Sardelli",
+    descripcion: "Retrato de Patricio Sardelli con un diseño gráfico inspirado en el rock.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Airbag - Patricio Sardelli  3.jpeg",
+    imagenSecundaria: "img/productos/Airbag - Patricio Sardelli.jpg",
+    disponible: true
+  },
+  {
+    id: 152,
+    nombre: "Airbag — Hermandad en Blanco y Negro",
+    descripcion: "La banda de los tres hermanos presentada en una composición monocromática.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Airbag – Hermandad en Blanco y Negro 3.jpeg",
+    imagenSecundaria: "img/productos/Airbag – Hermandad en Blanco y Negro.jpg",
+    disponible: true
+  },
+  {
+    id: 153,
+    nombre: "Airbag — Riff en Vivo",
+    descripcion: "Una escena de concierto en blanco y negro dedicada a la energía de Airbag.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Airbag – Riff en Vivo 3.jpeg",
+    imagenSecundaria: "img/productos/Airbag – Riff en Vivo.jpg",
+    disponible: true
+  },
+  {
+    id: 154,
+    nombre: "Airbag — Solo de Luces",
+    descripcion: "Retrato escénico de Airbag atravesado por una intensa composición lumínica.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Airbag – Solo de Luces 3.jpeg",
+    imagenSecundaria: "img/productos/Airbag – Solo de Luces.jpg",
+    disponible: true
+  },
+  {
+    id: 155,
+    nombre: "Fórmula 1 — Curvas y Velocidad",
+    descripcion: "Póster deportivo dedicado a las curvas, los circuitos y la velocidad de Fórmula 1.",
+    categoria: "f1",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Formula 1 - Curvas y Velocidad 3.jpeg",
+    imagenSecundaria: "img/productos/Formula 1 - Curvas y Velocidad.png",
+    disponible: true
+  },
+  {
+    id: 156,
+    nombre: "Harry Potter — Carta para Harry",
+    descripcion: "Homenaje mágico a la carta que cambia el destino de Harry Potter.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Harry Potter - Carta para Harry 3.jpeg",
+    imagenSecundaria: "img/productos/Harry Potter - Carta para Harry.jpg",
+    disponible: true
+  },
+  {
+    id: 157,
+    nombre: "Harry Potter — Hogwarts",
+    descripcion: "El castillo de Hogwarts representado como una lámina cinematográfica y mágica.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Harry Potter - Hogwarts 3.jpeg",
+    imagenSecundaria: "img/productos/Harry Potter - Hogwarts.jpg",
+    disponible: true
+  },
+  {
+    id: 158,
+    nombre: "Harry Potter — Las Reliquias de la Muerte",
+    descripcion: "Diseño inspirado en las Reliquias de la Muerte y el universo de Harry Potter.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Harry Potter - Las Reliquias de la Muerte 3.jpeg",
+    imagenSecundaria: "img/productos/Harry Potter - Las Reliquias de la Muerte.jpg",
+    disponible: true
+  },
+  {
+    id: 159,
+    nombre: "Indio Solari — Ji Ji Ji y el Pogo",
+    descripcion: "Homenaje al Indio Solari y a la energía clásica de Los Redondos.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Indio Solari – Ji Ji Ji y el Pogo 3.jpeg",
+    imagenSecundaria: "img/productos/Indio Solari – Ji Ji Ji y el Pogo.jpg",
+    disponible: true
+  },
+  {
+    id: 160,
+    nombre: "Las Malvinas son Argentinas",
+    descripcion: "Lámina homenaje a las Islas Malvinas y su vínculo histórico con Argentina.",
+    categoria: "politica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Las malvinas son argentinas 3.jpeg",
+    imagenSecundaria: "img/productos/Las malvinas son argentinas.png",
+    disponible: true
+  },
+  {
+    id: 161,
+    nombre: "Led Zeppelin — Dirigible en Haz Rojo",
+    descripcion: "Ilustración inspirada en el universo de Led Zeppelin y su simbología clásica.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Led Zeppelin – Dirigible en Haz Rojo 3.jpeg",
+    imagenSecundaria: "img/productos/Led Zeppelin – Dirigible en Haz Rojo.jpg",
+    disponible: true
+  },
+  {
+    id: 162,
+    nombre: "Messi — Postales de una Leyenda",
+    descripcion: "Lionel Messi reunido en una serie de postales de una carrera extraordinaria.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Messi - Postales de una Leyenda 3.jpeg",
+    imagenSecundaria: "img/productos/Messi - Postales de una Leyenda.jpg",
+    disponible: true
+  },
+  {
+    id: 163,
+    nombre: "Messi — Selección Argentina, Mosaico de Gloria",
+    descripcion: "Messi y la Selección Argentina celebrados en un mosaico celeste y blanco.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Messi - Selección Argentina – Mosaico de Gloria 3.jpeg",
+    imagenSecundaria: "img/productos/Messi - Selección Argentina – Mosaico de Gloria.jpg",
+    disponible: true
+  },
+  {
+    id: 164,
+    nombre: "Messi — Un Último Baile",
+    descripcion: "Una composición artística inspirada en Lionel Messi y su trayectoria.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Messi - un ultimo baile 3.jpeg",
+    imagenSecundaria: "img/productos/Messi - un ultimo baile.jpg",
+    disponible: true
+  },
+  {
+    id: 165,
+    nombre: "Messi — Marea Celeste y Blanca",
+    descripcion: "Lionel Messi rodeado por una marea gráfica celeste y blanca.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Messi -Marea Celeste y Blanca 3.jpeg",
+    imagenSecundaria: "img/productos/Messi -Marea Celeste y Blanca.png",
+    disponible: true
+  },
+  {
+    id: 166,
+    nombre: "Messi — Abrazo de Gol",
+    descripcion: "Messi convertido en una celebración editorial de emoción y triunfo.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Messi – Abrazo de Gol 3.jpeg",
+    imagenSecundaria: "img/productos/Messi – Abrazo de Gol.png",
+    disponible: true
+  },
+  {
+    id: 167,
+    nombre: "One Piece — Barbablanca",
+    descripcion: "Homenaje a Barbablanca con una estética épica inspirada en One Piece.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/One Piece - Barbablanca 3.jpeg",
+    imagenSecundaria: "img/productos/One Piece - Barbablanca.jpg",
+    disponible: true
+  },
+  {
+    id: 168,
+    nombre: "Patricio Rey — Esa Estrella Era Mi Lujo",
+    descripcion: "Lámina inspirada en la canción y la estética emblemática de Los Redondos.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Patricio Rey – Esa Estrella Era Mi Lujo 3.jpeg",
+    imagenSecundaria: "img/productos/Patricio Rey – Esa Estrella Era Mi Lujo.jpg",
+    disponible: true
+  },
+  {
+    id: 169,
+    nombre: "Patricio Rey — Mientras Tanto el Sol se Muere",
+    descripcion: "Diseño dedicado al universo poético y musical de Patricio Rey.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Patricio Rey – Mientras Tanto el Sol se Muere.jpeg",
+    imagenSecundaria: "img/productos/Patricio Rey – Mientras Tanto el Sol se Muere.jpg",
+    disponible: true
+  },
+  {
+    id: 170,
+    nombre: "Patricio Rey — Oktubre Historia y Temas",
+    descripcion: "Póster dedicado al álbum Oktubre y sus temas icónicos.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Patricio Rey – Oktubre Historia y Temas 3.jpeg",
+    imagenSecundaria: "img/productos/Patricio Rey – Oktubre Historia y Temas.png",
+    disponible: true
+  },
+  {
+    id: 171,
+    nombre: "Pink Floyd — Luna",
+    descripcion: "Composición psicodélica inspirada en Pink Floyd y su universo lunar.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Pink Floyd - Luna 3.jpeg",
+    imagenSecundaria: "img/productos/Pink Floyd - Luna.jpg",
+    disponible: true
+  },
+  {
+    id: 172,
+    nombre: "Ronaldinho — Joga Bonito",
+    descripcion: "Homenaje a Ronaldinho y su forma de jugar al fútbol con arte y alegría.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Ronaldinho - Joga bonito 3.jpeg",
+    imagenSecundaria: "img/productos/Ronaldinho - Joga bonito.jpg",
+    disponible: true
+  },
+  {
+    id: 173,
+    nombre: "Slam Dunk — Hanamichi Sakuragi",
+    descripcion: "Póster deportivo inspirado en Hanamichi Sakuragi y el manga Slam Dunk.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Slam Dunk - Hanamichi Sakuragi 3.jpeg",
+    imagenSecundaria: "img/productos/Slam Dunk - Hanamichi Sakuragi.jpg",
+    disponible: true
+  },
+  {
+    id: 174,
+    nombre: "Slam Dunk — Volcada de Hanamichi",
+    descripcion: "Lámina dinámica dedicada a la potencia y el salto de Hanamichi Sakuragi.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/productos/Slam Dunk - Hanamichi Sakuragi Volcada 3.jpeg",
+    imagenSecundaria: "img/productos/Slam Dunk - Hanamichi Sakuragi Volcada.jpg",
+    disponible: true
   }
 ];
 

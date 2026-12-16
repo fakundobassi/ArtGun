@@ -818,10 +818,10 @@ document.addEventListener('DOMContentLoaded', () => {
       (mostrarPersonalizada ? crearTarjetaPersonalizada() : '');
     actualizarTarjetaPersonalizada();
 
-    // Fade-in escalonado
     requestAnimationFrame(() => {
       grid.querySelectorAll('.fade-in').forEach((el, i) => {
-        setTimeout(() => el.classList.add('visible'), i * 60);
+        el.style.transitionDelay = `${Math.min(i % 8, 7) * 45}ms`;
+        observer.observe(el);
       });
     });
   }
@@ -864,7 +864,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
 
-  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  document.querySelectorAll('.fade-in, .reveal-left, .reveal-right, .reveal-scale').forEach(el => observer.observe(el));
 
   /* =============================
      RENDERIZADO INICIAL
@@ -895,10 +895,34 @@ document.addEventListener('DOMContentLoaded', () => {
      PARALLAX HERO LEVE
      ============================= */
   const heroImg = document.querySelector('.hero-image-col img');
-  if (heroImg && window.matchMedia('(min-width: 1024px)').matches) {
-    window.addEventListener('scroll', () => {
-      heroImg.style.transform = `translateY(${window.pageYOffset * 0.2}px)`;
-    }, { passive: true });
+  const marcaImgs = document.querySelectorAll('.marca-img-wrap img');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const enableParallax = window.matchMedia('(min-width: 1024px)').matches && !reduceMotion.matches;
+
+  if (heroImg && enableParallax) {
+    let parallaxFrame = 0;
+
+    const actualizarParallax = () => {
+      parallaxFrame = 0;
+      const scroll = window.pageYOffset;
+      heroImg.style.transform = `translate3d(0, ${Math.min(scroll * 0.12, 90)}px, 0) scale(1.04)`;
+
+      marcaImgs.forEach((img, indice) => {
+        const rect = img.closest('.marca-imagenes').getBoundingClientRect();
+        if (rect.bottom >= 0 && rect.top <= window.innerHeight) {
+          const desplazamiento = (window.innerHeight * 0.5 - (rect.top + rect.height * 0.5)) * (indice % 2 ? 0.018 : -0.012);
+          img.style.transform = `translate3d(0, ${desplazamiento}px, 0) scale(1.025)`;
+        }
+      });
+    };
+
+    const solicitarParallax = () => {
+      if (!parallaxFrame) parallaxFrame = requestAnimationFrame(actualizarParallax);
+    };
+
+    window.addEventListener('scroll', solicitarParallax, { passive: true });
+    window.addEventListener('resize', solicitarParallax, { passive: true });
+    actualizarParallax();
   }
 
   /* =============================

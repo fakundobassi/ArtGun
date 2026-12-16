@@ -8,10 +8,12 @@
 
 /* --- VARIABLES CSS --- */
 :root {
-  --negro: #111111;
+  --negro: #171717;
   --blanco: #FFFFFF;
-  --rojo: #D92727;
+  --marfil: #F3EFE7;
+  --rojo: #D9232E;
   --rojo-hover: #b81f1f;
+  --cemento: #A5A19A;
   --gris-claro: #F3F3F3;
   --gris-medio: #E0E0E0;
   --gris-texto: #666666;
@@ -350,7 +352,9 @@ ul {
   grid-template-columns: 1fr 1fr;
   align-items: center;
   padding-top: 84px;
-  background: var(--negro);
+  background:
+    linear-gradient(90deg, var(--negro) 0 50%, transparent 50%),
+    var(--negro);
   position: relative;
   overflow: hidden;
 }
@@ -409,6 +413,7 @@ ul {
   color: var(--blanco);
   letter-spacing: 0.01em;
   margin-bottom: 28px;
+  text-transform: uppercase;
 }
 
 .hero-titulo span {
@@ -418,6 +423,17 @@ ul {
 .hero-titulo .accent {
   color: var(--rojo);
   position: relative;
+}
+
+.hero-titulo .accent::after {
+  content: '';
+  position: absolute;
+  left: 0.02em;
+  bottom: -0.12em;
+  width: 0.72em;
+  height: 7px;
+  background: var(--rojo);
+  transform: rotate(-2deg);
 }
 
 .hero-subtitulo {
@@ -573,7 +589,10 @@ ul {
    SECCIÓN CATÁLOGO
    ============================================ */
 .catalogo {
-  background: var(--blanco);
+  background:
+    linear-gradient(90deg, transparent 0 49.9%, rgba(23, 23, 23, 0.035) 50%, transparent 50.1%),
+    var(--marfil);
+  background-size: 120px 100%;
 }
 
 .section-header {
@@ -630,7 +649,7 @@ ul {
 
 .search-wrap {
   position: relative;
-  max-width: 400px;
+  max-width: 480px;
   margin: 0 auto;
 }
 
@@ -645,9 +664,9 @@ ul {
 
 #buscador {
   width: 100%;
-  padding: 12px 16px 12px 46px;
-  border: 1.5px solid var(--gris-medio);
-  border-radius: var(--border-radius-lg);
+  padding: 14px 18px 14px 46px;
+  border: 1.5px solid var(--negro);
+  border-radius: 0;
   font-family: var(--font-cuerpo);
   font-size: 14px;
   color: var(--negro);
@@ -667,9 +686,12 @@ ul {
 
 .filtros-wrap {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 8px;
-  justify-content: center;
+  justify-content: flex-start;
+  overflow-x: auto;
+  padding: 4px 2px 10px;
+  scrollbar-width: thin;
 }
 
 .filtro-btn {
@@ -682,7 +704,7 @@ ul {
   color: var(--gris-texto);
   background: var(--blanco);
   border: 1.5px solid var(--gris-medio);
-  border-radius: 100px;
+  border-radius: 0;
   cursor: pointer;
   transition: var(--transition);
 }
@@ -702,7 +724,7 @@ ul {
 .productos-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
+  gap: 32px 24px;
 }
 
 /* --- Tarjeta de Producto --- */
@@ -711,17 +733,55 @@ ul {
   flex-direction: column;
   background: var(--blanco);
   border: 1px solid var(--gris-medio);
-  border-radius: var(--border-radius-lg);
+  border-radius: 0;
   overflow: hidden;
-  transition: var(--transition);
+  transition:
+    transform 0.38s cubic-bezier(.2,.75,.25,1),
+    box-shadow 0.38s ease,
+    border-color 0.38s ease;
   cursor: pointer;
   position: relative;
+  isolation: isolate;
 }
 
 .producto-card:hover {
-  box-shadow: var(--shadow-hover);
-  transform: translateY(-6px);
-  border-color: transparent;
+  z-index: 4;
+  box-shadow: 0 18px 44px rgba(23,23,23,0.18);
+  transform: translateY(-10px) scale(1.015);
+  border-color: var(--negro);
+}
+
+.producto-card::before {
+  content: '';
+  position: absolute;
+  z-index: 5;
+  left: 0;
+  top: 0;
+  width: 5px;
+  height: 0;
+  background: var(--rojo);
+  transition: height 0.38s cubic-bezier(.2,.75,.25,1);
+  pointer-events: none;
+}
+
+.producto-card:hover::before,
+.producto-card:focus-visible::before,
+.producto-card.is-expanded::before {
+  height: 100%;
+}
+
+.producto-card .producto-info,
+.producto-card .producto-footer,
+.producto-card .btn-carrito-full {
+  transition: opacity 0.28s ease, transform 0.38s cubic-bezier(.2,.75,.25,1);
+}
+
+.producto-card:hover .producto-descripcion {
+  -webkit-line-clamp: 3;
+}
+
+.producto-card:hover .producto-info {
+  transform: translateY(-2px);
 }
 
 .producto-card[data-id] {
@@ -2187,12 +2247,45 @@ ul {
 .fade-in {
   opacity: 0;
   transform: translateY(28px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
+  transition:
+    opacity 0.72s cubic-bezier(.2,.75,.25,1),
+    transform 0.72s cubic-bezier(.2,.75,.25,1),
+    clip-path 0.72s cubic-bezier(.2,.75,.25,1);
+  will-change: opacity, transform;
 }
 
 .fade-in.visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-38px);
+  transition: opacity 0.72s ease, transform 0.72s cubic-bezier(.2,.75,.25,1);
+}
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(38px);
+  transition: opacity 0.72s ease, transform 0.72s cubic-bezier(.2,.75,.25,1);
+}
+
+.reveal-left.visible,
+.reveal-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-scale {
+  opacity: 0;
+  transform: scale(0.94);
+  transition: opacity 0.72s ease, transform 0.72s cubic-bezier(.2,.75,.25,1);
+}
+
+.reveal-scale.visible {
+  opacity: 1;
+  transform: scale(1);
 }
 
 .fade-in-delay-1 { transition-delay: 0.1s; }
@@ -2616,6 +2709,19 @@ ul {
   .hero-content,
   .hero-image-col {
     animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  .producto-card:hover {
+    transform: none;
   }
 }
 
