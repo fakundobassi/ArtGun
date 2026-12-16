@@ -1475,8 +1475,8 @@ const PRODUCTOS = [
     descripcion: "Airbag en escena, con una composición energética inspirada en el rock argentino.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Airbag - Energía en Vivo.jpeg",
-    imagenSecundaria: "img/productos/Airbag - Energía en Vivo.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Airbag - Energía en Vivo.webp",
+    imagenSecundaria: "img/optimizadas/productos/Airbag - Energía en Vivo.webp",
     disponible: true
   },
   {
@@ -1485,8 +1485,8 @@ const PRODUCTOS = [
     descripcion: "Retrato musical de Guido Sardelli con estética de póster y escenario.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Airbag - Guido Sardelli 3.jpeg",
-    imagenSecundaria: "img/productos/Airbag - Guido Sardelli.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Airbag - Guido Sardelli 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Airbag - Guido Sardelli.webp",
     disponible: true
   },
   {
@@ -1495,8 +1495,8 @@ const PRODUCTOS = [
     descripcion: "Retrato de Airbag con máscaras rojas y una estética intensa de póster.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Airbag - Máscara Roja 3.jpeg",
-    imagenSecundaria: "img/productos/Airbag - Máscara Roja.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Airbag - Máscara Roja 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Airbag - Máscara Roja.webp",
     disponible: true
   },
   {
@@ -1505,8 +1505,8 @@ const PRODUCTOS = [
     descripcion: "Airbag iluminado por las luces del escenario en una composición nocturna.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Airag - Noche en el Escenario 3.jpeg",
-    imagenSecundaria: "img/productos/Airbag - Noche en el Escenario.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Airag - Noche en el Escenario 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Airbag - Noche en el Escenario.webp",
     disponible: true
   },
   {
@@ -1515,8 +1515,8 @@ const PRODUCTOS = [
     descripcion: "Retrato editorial de Pato Sardelli con estética urbana y contemporánea.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Airbag - Pato Sardelli v1 3.jpeg",
-    imagenSecundaria: "img/productos/Airbag - Pato Sardelli v1.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Airbag - Pato Sardelli v1 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Airbag - Pato Sardelli v1.webp",
     disponible: true
   },
   {
@@ -1525,8 +1525,8 @@ const PRODUCTOS = [
     descripcion: "Nueva edición fotográfica de Pato Sardelli con una composición de concierto.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Airbag - Pato Sardelli v2 3.jpeg",
-    imagenSecundaria: "img/productos/Airbag - Pato Sardelli v2.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Airbag - Pato Sardelli v2 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Airbag - Pato Sardelli v2.webp",
     disponible: true
   },
   {
@@ -1535,8 +1535,8 @@ const PRODUCTOS = [
     descripcion: "Retrato de Patricio Sardelli con un diseño gráfico inspirado en el rock.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Airbag - Patricio Sardelli  3.jpeg",
-    imagenSecundaria: "img/productos/Airbag - Patricio Sardelli.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Airbag - Patricio Sardelli  3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Airbag - Patricio Sardelli.webp",
     disponible: true
   },
   {
@@ -1545,8 +1545,8 @@ const PRODUCTOS = [
     descripcion: "La banda de los tres hermanos presentada en una composición monocromática.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Airbag – Hermandad en Blanco y Negro 3.jpeg",
-    imagenSecundaria: "img/productos/Airbag – Hermandad en Blanco y Negro.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Airbag – Hermandad en Blanco y Negro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Airbag – Hermandad en Blanco y Negro.webp",
     disponible: true
   },
   {
@@ -1555,8 +1555,8 @@ const PRODUCTOS = [
     descripcion: "Una escena de concierto en blanco y negro dedicada a la energía de Airbag.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Airbag – Riff en Vivo 3.jpeg",
-    imagenSecundaria: "img/productos/Airbag – Riff en Vivo.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Airbag – Riff en Vivo 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Airbag – Riff en Vivo.webp",
     disponible: true
   },
   {
@@ -1565,8 +1565,8 @@ const PRODUCTOS = [
     descripcion: "Retrato escénico de Airbag atravesado por una intensa composición lumínica.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Airbag – Solo de Luces 3.jpeg",
-    imagenSecundaria: "img/productos/Airbag – Solo de Luces.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Airbag – Solo de Luces 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Airbag – Solo de Luces.webp",
     disponible: true
   },
   {
@@ -1575,8 +1575,8 @@ const PRODUCTOS = [
     descripcion: "Póster deportivo dedicado a las curvas, los circuitos y la velocidad de Fórmula 1.",
     categoria: "f1",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Formula 1 - Curvas y Velocidad 3.jpeg",
-    imagenSecundaria: "img/productos/Formula 1 - Curvas y Velocidad.png",
+    imagenPrincipal: "img/optimizadas/productos/Formula 1 - Curvas y Velocidad 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Formula 1 - Curvas y Velocidad.webp",
     disponible: true
   },
   {
@@ -1585,8 +1585,8 @@ const PRODUCTOS = [
     descripcion: "Homenaje mágico a la carta que cambia el destino de Harry Potter.",
     categoria: "cine",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Harry Potter - Carta para Harry 3.jpeg",
-    imagenSecundaria: "img/productos/Harry Potter - Carta para Harry.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Harry Potter - Carta para Harry 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Harry Potter - Carta para Harry.webp",
     disponible: true
   },
   {
@@ -1595,8 +1595,8 @@ const PRODUCTOS = [
     descripcion: "El castillo de Hogwarts representado como una lámina cinematográfica y mágica.",
     categoria: "cine",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Harry Potter - Hogwarts 3.jpeg",
-    imagenSecundaria: "img/productos/Harry Potter - Hogwarts.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Harry Potter - Hogwarts 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Harry Potter - Hogwarts.webp",
     disponible: true
   },
   {
@@ -1605,8 +1605,8 @@ const PRODUCTOS = [
     descripcion: "Diseño inspirado en las Reliquias de la Muerte y el universo de Harry Potter.",
     categoria: "cine",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Harry Potter - Las Reliquias de la Muerte 3.jpeg",
-    imagenSecundaria: "img/productos/Harry Potter - Las Reliquias de la Muerte.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Harry Potter - Las Reliquias de la Muerte 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Harry Potter - Las Reliquias de la Muerte.webp",
     disponible: true
   },
   {
@@ -1615,8 +1615,8 @@ const PRODUCTOS = [
     descripcion: "Homenaje al Indio Solari y a la energía clásica de Los Redondos.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Indio Solari – Ji Ji Ji y el Pogo 3.jpeg",
-    imagenSecundaria: "img/productos/Indio Solari – Ji Ji Ji y el Pogo.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Indio Solari – Ji Ji Ji y el Pogo 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Indio Solari – Ji Ji Ji y el Pogo.webp",
     disponible: true
   },
   {
@@ -1625,8 +1625,8 @@ const PRODUCTOS = [
     descripcion: "Lámina homenaje a las Islas Malvinas y su vínculo histórico con Argentina.",
     categoria: "politica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Las malvinas son argentinas 3.jpeg",
-    imagenSecundaria: "img/productos/Las malvinas son argentinas.png",
+    imagenPrincipal: "img/optimizadas/productos/Las malvinas son argentinas 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Las malvinas son argentinas.webp",
     disponible: true
   },
   {
@@ -1635,8 +1635,8 @@ const PRODUCTOS = [
     descripcion: "Ilustración inspirada en el universo de Led Zeppelin y su simbología clásica.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Led Zeppelin – Dirigible en Haz Rojo 3.jpeg",
-    imagenSecundaria: "img/productos/Led Zeppelin – Dirigible en Haz Rojo.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Led Zeppelin – Dirigible en Haz Rojo 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Led Zeppelin – Dirigible en Haz Rojo.webp",
     disponible: true
   },
   {
@@ -1645,8 +1645,8 @@ const PRODUCTOS = [
     descripcion: "Lionel Messi reunido en una serie de postales de una carrera extraordinaria.",
     categoria: "futbol",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Messi - Postales de una Leyenda 3.jpeg",
-    imagenSecundaria: "img/productos/Messi - Postales de una Leyenda.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Messi - Postales de una Leyenda 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Messi - Postales de una Leyenda.webp",
     disponible: true
   },
   {
@@ -1655,8 +1655,8 @@ const PRODUCTOS = [
     descripcion: "Messi y la Selección Argentina celebrados en un mosaico celeste y blanco.",
     categoria: "futbol",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Messi - Selección Argentina – Mosaico de Gloria 3.jpeg",
-    imagenSecundaria: "img/productos/Messi - Selección Argentina – Mosaico de Gloria.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Messi - Selección Argentina – Mosaico de Gloria 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Messi - Selección Argentina – Mosaico de Gloria.webp",
     disponible: true
   },
   {
@@ -1665,8 +1665,8 @@ const PRODUCTOS = [
     descripcion: "Una composición artística inspirada en Lionel Messi y su trayectoria.",
     categoria: "futbol",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Messi - un ultimo baile 3.jpeg",
-    imagenSecundaria: "img/productos/Messi - un ultimo baile.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Messi - un ultimo baile 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Messi - un ultimo baile.webp",
     disponible: true
   },
   {
@@ -1675,8 +1675,8 @@ const PRODUCTOS = [
     descripcion: "Lionel Messi rodeado por una marea gráfica celeste y blanca.",
     categoria: "futbol",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Messi -Marea Celeste y Blanca 3.jpeg",
-    imagenSecundaria: "img/productos/Messi -Marea Celeste y Blanca.png",
+    imagenPrincipal: "img/optimizadas/productos/Messi -Marea Celeste y Blanca 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Messi -Marea Celeste y Blanca.webp",
     disponible: true
   },
   {
@@ -1685,8 +1685,8 @@ const PRODUCTOS = [
     descripcion: "Messi convertido en una celebración editorial de emoción y triunfo.",
     categoria: "futbol",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Messi – Abrazo de Gol 3.jpeg",
-    imagenSecundaria: "img/productos/Messi – Abrazo de Gol.png",
+    imagenPrincipal: "img/optimizadas/productos/Messi – Abrazo de Gol 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Messi – Abrazo de Gol.webp",
     disponible: true
   },
   {
@@ -1695,8 +1695,8 @@ const PRODUCTOS = [
     descripcion: "Homenaje a Barbablanca con una estética épica inspirada en One Piece.",
     categoria: "otros",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/One Piece - Barbablanca 3.jpeg",
-    imagenSecundaria: "img/productos/One Piece - Barbablanca.jpg",
+    imagenPrincipal: "img/optimizadas/productos/One Piece - Barbablanca 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/One Piece - Barbablanca.webp",
     disponible: true
   },
   {
@@ -1705,8 +1705,8 @@ const PRODUCTOS = [
     descripcion: "Lámina inspirada en la canción y la estética emblemática de Los Redondos.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Patricio Rey – Esa Estrella Era Mi Lujo 3.jpeg",
-    imagenSecundaria: "img/productos/Patricio Rey – Esa Estrella Era Mi Lujo.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Patricio Rey – Esa Estrella Era Mi Lujo 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Patricio Rey – Esa Estrella Era Mi Lujo.webp",
     disponible: true
   },
   {
@@ -1715,8 +1715,8 @@ const PRODUCTOS = [
     descripcion: "Diseño dedicado al universo poético y musical de Patricio Rey.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Patricio Rey – Mientras Tanto el Sol se Muere.jpeg",
-    imagenSecundaria: "img/productos/Patricio Rey – Mientras Tanto el Sol se Muere.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Patricio Rey – Mientras Tanto el Sol se Muere.webp",
+    imagenSecundaria: "img/optimizadas/productos/Patricio Rey – Mientras Tanto el Sol se Muere.webp",
     disponible: true
   },
   {
@@ -1725,8 +1725,8 @@ const PRODUCTOS = [
     descripcion: "Póster dedicado al álbum Oktubre y sus temas icónicos.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Patricio Rey – Oktubre Historia y Temas 3.jpeg",
-    imagenSecundaria: "img/productos/Patricio Rey – Oktubre Historia y Temas.png",
+    imagenPrincipal: "img/optimizadas/productos/Patricio Rey – Oktubre Historia y Temas 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Patricio Rey – Oktubre Historia y Temas.webp",
     disponible: true
   },
   {
@@ -1735,8 +1735,8 @@ const PRODUCTOS = [
     descripcion: "Composición psicodélica inspirada en Pink Floyd y su universo lunar.",
     categoria: "cine-musica",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Pink Floyd - Luna 3.jpeg",
-    imagenSecundaria: "img/productos/Pink Floyd - Luna.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Pink Floyd - Luna 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Pink Floyd - Luna.webp",
     disponible: true
   },
   {
@@ -1745,8 +1745,8 @@ const PRODUCTOS = [
     descripcion: "Homenaje a Ronaldinho y su forma de jugar al fútbol con arte y alegría.",
     categoria: "futbol",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Ronaldinho - Joga bonito 3.jpeg",
-    imagenSecundaria: "img/productos/Ronaldinho - Joga bonito.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Ronaldinho - Joga bonito 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Ronaldinho - Joga bonito.webp",
     disponible: true
   },
   {
@@ -1755,8 +1755,8 @@ const PRODUCTOS = [
     descripcion: "Póster deportivo inspirado en Hanamichi Sakuragi y el manga Slam Dunk.",
     categoria: "otros",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Slam Dunk - Hanamichi Sakuragi 3.jpeg",
-    imagenSecundaria: "img/productos/Slam Dunk - Hanamichi Sakuragi.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Slam Dunk - Hanamichi Sakuragi 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Slam Dunk - Hanamichi Sakuragi.webp",
     disponible: true
   },
   {
@@ -1765,8 +1765,8 @@ const PRODUCTOS = [
     descripcion: "Lámina dinámica dedicada a la potencia y el salto de Hanamichi Sakuragi.",
     categoria: "otros",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/productos/Slam Dunk - Hanamichi Sakuragi Volcada 3.jpeg",
-    imagenSecundaria: "img/productos/Slam Dunk - Hanamichi Sakuragi Volcada.jpg",
+    imagenPrincipal: "img/optimizadas/productos/Slam Dunk - Hanamichi Sakuragi Volcada 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Slam Dunk - Hanamichi Sakuragi Volcada.webp",
     disponible: true
   }
 ];
