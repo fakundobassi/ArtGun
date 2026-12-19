@@ -909,8 +909,181 @@ document.addEventListener('DOMContentLoaded', () => {
      }
 
   /* =============================
-     NAVEGACIÓN SUAVE
+     COLECCIONES
      ============================= */
+  const COLECCIONES = {
+    'dragon-ball': {
+      nombre: 'Dragon Ball',
+      eyebrow: 'Anime',
+      desc: 'Los guerreros más poderosos del universo, en cuadros de colección.',
+      imagen: 'img/optimizadas/productos/gohan se enoja_3.webp',
+      ids: [4, 5, 72]
+    },
+    'jordan': {
+      nombre: 'Michael Jordan',
+      eyebrow: 'Básquet',
+      desc: 'El GOAT del baloncesto. Seis anillos, una leyenda.',
+      imagen: 'img/optimizadas/productos/Jordan – The GOAT 3.webp',
+      ids: [124, 142, 198, 199]
+    },
+    'boca': {
+      nombre: 'Boca Juniors',
+      eyebrow: 'Fútbol',
+      desc: 'La pasión xeneize en cada cuadro. Azul y oro para siempre.',
+      imagen: 'img/optimizadas/productos/Boca El Corazón del Templo 3.webp',
+      ids: [20, 93, 113, 114, 115, 116, 117, 118, 119, 120, 125, 126]
+    },
+    'river': {
+      nombre: 'River Plate',
+      eyebrow: 'Fútbol',
+      desc: 'El Monumental y la banda roja. El más grande.',
+      imagen: 'img/optimizadas/productos/Estadio Monumental 3.webp',
+      ids: [30]
+    },
+    'racing': {
+      nombre: 'Racing Club',
+      eyebrow: 'Fútbol',
+      desc: 'La Academia. El Cilindro y la celeste y blanca.',
+      imagen: 'img/optimizadas/productos/El_Cilindro 3.webp',
+      ids: [43, 56]
+    },
+    'san-lorenzo': {
+      nombre: 'San Lorenzo',
+      eyebrow: 'Fútbol',
+      desc: 'El Ciclón azulgrana. El Nuevo Gasómetro y su historia.',
+      imagen: 'img/optimizadas/productos/San lorenz- collage 3.webp',
+      ids: [135, 136, 137, 138, 139]
+    },
+    'messi': {
+      nombre: 'Messi',
+      eyebrow: 'Fútbol',
+      desc: 'El mejor de todos los tiempos. Cada cuadro, una obra maestra.',
+      imagen: 'img/optimizadas/productos/messi goat 3.webp',
+      ids: [11, 14, 21, 55, 106, 127, 128, 129, 130, 131, 162, 163, 164, 165, 166, 204]
+    },
+    'redondos': {
+      nombre: 'Patricio Rey',
+      eyebrow: 'Música',
+      desc: 'Los Redonditos de Ricota y el Indio Solari. El rock más grande.',
+      imagen: 'img/optimizadas/productos/Poster Los Redondos 3.webp',
+      ids: [16, 25, 26, 35, 74, 132, 133, 159, 168, 169, 170]
+    },
+    'airbag': {
+      nombre: 'Airbag',
+      eyebrow: 'Música',
+      desc: 'Los hermanos Sardelli y el rock argentino contemporáneo.',
+      imagen: 'img/optimizadas/productos/Airbag – Hermandad en Blanco y Negro 3.webp',
+      ids: [145, 146, 147, 148, 149, 150, 151, 152, 153, 154]
+    },
+    'michael-jackson': {
+      nombre: 'Michael Jackson',
+      eyebrow: 'Música',
+      desc: 'El Rey del Pop en sus ediciones más icónicas.',
+      imagen: 'img/optimizadas/productos/michael gold mockup 3.webp',
+      ids: [7, 8, 12]
+    }
+  };
+
+  // Poblar contadores
+  document.querySelectorAll('[data-coleccion-count]').forEach(el => {
+    const col = COLECCIONES[el.dataset.coleccionCount];
+    if (col) el.textContent = `${col.ids.length} cuadros`;
+  });
+
+  const coleccionPanel = document.getElementById('coleccionPanel');
+  const coleccionPanelBackdrop = document.getElementById('coleccionPanelBackdrop');
+  const coleccionPanelGrid = document.getElementById('coleccionPanelGrid');
+  const coleccionPanelCerrar = document.getElementById('coleccionPanelCerrar');
+  const coleccionPanelHeader = document.getElementById('coleccionPanelHeader');
+  let coleccionScrollAnterior = 0;
+
+  function abrirColeccion(slug) {
+    const col = COLECCIONES[slug];
+    if (!col) return;
+
+    document.getElementById('coleccionPanelEyebrow').textContent = col.eyebrow;
+    document.getElementById('coleccionPanelTitulo').textContent = col.nombre;
+    document.getElementById('coleccionPanelDesc').textContent = col.desc;
+    coleccionPanelHeader.style.backgroundImage = `url('${col.imagen}')`;
+
+    const productos = col.ids.map(id => PRODUCTOS.find(p => p.id === id)).filter(Boolean);
+    coleccionPanelGrid.innerHTML = productos.map(crearTarjetaProducto).join('');
+
+    requestAnimationFrame(() => {
+      coleccionPanelGrid.querySelectorAll('.fade-in').forEach((el, i) => {
+        el.style.transitionDelay = `${Math.min(i, 7) * 55}ms`;
+        observer.observe(el);
+      });
+    });
+
+    coleccionScrollAnterior = window.scrollY;
+    document.body.style.overflow = 'hidden';
+    coleccionPanel.hidden = false;
+    coleccionPanelBackdrop.classList.add('activo');
+    requestAnimationFrame(() => coleccionPanel.classList.add('abierto'));
+    coleccionPanelCerrar.focus();
+  }
+
+  function cerrarColeccion() {
+    coleccionPanel.classList.remove('abierto');
+    coleccionPanelBackdrop.classList.remove('activo');
+    document.body.style.overflow = '';
+    coleccionPanel.addEventListener('transitionend', () => {
+      coleccionPanel.hidden = true;
+    }, { once: true });
+  }
+
+  document.getElementById('coleccionesGrid').addEventListener('click', e => {
+    const card = e.target.closest('[data-coleccion]');
+    if (card) abrirColeccion(card.dataset.coleccion);
+  });
+
+  coleccionPanelCerrar.addEventListener('click', cerrarColeccion);
+  coleccionPanelBackdrop.addEventListener('click', cerrarColeccion);
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !coleccionPanel.hidden && coleccionPanel.classList.contains('abierto')) {
+      cerrarColeccion();
+    }
+  });
+
+  // Reusar el click del grid de productos dentro del panel
+  coleccionPanelGrid.addEventListener('click', event => {
+    const tarjeta = event.target.closest('.producto-card[data-id]');
+    if (!tarjeta) return;
+    const producto = PRODUCTOS.find(item => String(item.id) === tarjeta.dataset.id);
+    if (producto && event.target.closest('.producto-agregar')) {
+      if (window.matchMedia('(max-width: 640px)').matches) {
+        abrirDetalleProducto(producto, tarjeta);
+      } else {
+        agregarAlCarrito(producto, Number(tarjeta.dataset.varianteSeleccionada || 0), tarjeta.dataset.colorSeleccionado);
+      }
+      event.stopPropagation();
+      return;
+    }
+    const botonImagen = event.target.closest('[data-navegar-imagen]');
+    if (producto && botonImagen) {
+      actualizarImagenTarjeta(producto, tarjeta, Number(tarjeta.dataset.imagenSeleccionada || 0) + Number(botonImagen.dataset.navegarImagen));
+      event.stopPropagation();
+      return;
+    }
+    const filaVariante = event.target.closest('.variante-item');
+    const botonSeleccion = event.target.closest('[data-select-variant], [data-select-color]');
+    if (producto && filaVariante) {
+      const indiceVariante = Number(filaVariante.dataset.idx);
+      const variante = producto.variantes[indiceVariante];
+      const color = botonSeleccion && botonSeleccion.hasAttribute('data-select-color')
+        ? botonSeleccion.dataset.selectColor
+        : (variante.coloresMarco.includes(tarjeta.dataset.colorSeleccionado) ? tarjeta.dataset.colorSeleccionado : variante.coloresMarco[0]);
+      actualizarSeleccionProducto(tarjeta, producto, indiceVariante, color);
+      event.stopPropagation();
+      return;
+    }
+    if (event.target.closest('a, button, input, select, label')) return;
+    if (producto) abrirDetalleProducto(producto, tarjeta);
+  });
+
+
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
       const target = document.querySelector(this.getAttribute('href'));

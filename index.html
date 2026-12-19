@@ -361,88 +361,143 @@
     </dialog>
 
     <!-- ===========================
-         SECCIÓN DE MARCA
+         COLECCIONES
          =========================== -->
-    <section id="marca" class="seccion-marca section-padding" aria-label="Sobre ARTGUN">
+    <section id="marca" class="seccion-colecciones section-padding" aria-label="Colecciones temáticas">
       <div class="container">
 
-        <div class="marca-grid">
-
-          <div class="marca-content">
-
-            <div class="section-eyebrow" style="justify-content:flex-start;">
-              <span class="section-eyebrow-dot" aria-hidden="true"></span>
-              <span class="section-eyebrow-text">Nuestra Filosofía</span>
-            </div>
-
-            <h2 class="section-titulo fade-in">
-              EL ARTE NO ES<br>SOLO PARA <span>MIRAR.</span>
-            </h2>
-
-            <p class="marca-texto fade-in fade-in-delay-1">
-              En ARTGUN creemos que los espacios también hablan de quienes los habitan. Por eso seleccionamos diseños que transmiten ideas, despiertan emociones y le dan personalidad a cada rincón.
-            </p>
-
-            <div class="marca-features">
-
-              <div class="marca-feature fade-in fade-in-delay-1">
-                <div class="marca-feature-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
-                  </svg>
-                </div>
-                <div class="marca-feature-texto">
-                  <h4>Diseño de Calidad</h4>
-                  <p>Seleccionamos piezas con alto estándar estético y de impresión.</p>
-                </div>
-              </div>
-
-              <div class="marca-feature fade-in fade-in-delay-2">
-                <div class="marca-feature-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
-                    <polyline points="21 15 16 10 5 21"></polyline>
-                  </svg>
-                </div>
-                <div class="marca-feature-texto">
-                  <h4>Amplia Variedad</h4>
-                  <p>Desde diseños minimalistas hasta composiciones tipográficas de impacto.</p>
-                </div>
-              </div>
-
-              <div class="marca-feature fade-in fade-in-delay-3">
-                <div class="marca-feature-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
-                  </svg>
-                </div>
-                <div class="marca-feature-texto">
-                  <h4>Atención Personalizada</h4>
-                  <p>Asesoramiento directo por WhatsApp para ayudarte a elegir el cuadro ideal.</p>
-                </div>
-              </div>
-
-            </div>
-
+        <header class="section-header fade-in">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-dot" aria-hidden="true"></span>
+            <span class="section-eyebrow-text">Temáticas</span>
           </div>
+          <h2 class="section-titulo">COLECCIONES<br><span class="text-rojo">ESPECIALES</span></h2>
+          <p class="section-subtitulo">Explorá nuestras colecciones temáticas. Cada una tiene su propio universo visual.</p>
+        </header>
 
-          <!-- Collage de imágenes -->
-          <div class="marca-imagenes fade-in fade-in-delay-2" aria-hidden="true">
-            <div class="marca-img-wrap">
-              <img src="img/optimizadas/productos/michael rojoo 3.webp" alt="King of Pop — ARTGUN" loading="lazy">
+        <div class="colecciones-grid" id="coleccionesGrid">
+
+          <button class="coleccion-card fade-in" data-coleccion="dragon-ball" type="button" aria-label="Ver colección Dragon Ball">
+            <div class="coleccion-card-bg" style="background-image:url('img/optimizadas/productos/gohan se enoja_3.webp')"></div>
+            <div class="coleccion-card-overlay" style="--col1:#f5a623;--col2:#d9232e"></div>
+            <div class="coleccion-card-content">
+              <span class="coleccion-eyebrow">Anime</span>
+              <h3>Dragon Ball</h3>
+              <span class="coleccion-count" data-coleccion-count="dragon-ball"></span>
             </div>
-            <div class="marca-img-wrap">
-              <img src="img/optimizadas/productos/gohan se enoja_3.webp" alt="Gohan SSJ2 — ARTGUN" loading="lazy">
+          </button>
+
+          <button class="coleccion-card fade-in fade-in-delay-1" data-coleccion="jordan" type="button" aria-label="Ver colección Michael Jordan">
+            <div class="coleccion-card-bg" style="background-image:url('img/optimizadas/productos/Jordan – The GOAT 3.webp')"></div>
+            <div class="coleccion-card-overlay" style="--col1:#111;--col2:#c8102e"></div>
+            <div class="coleccion-card-content">
+              <span class="coleccion-eyebrow">Básquet</span>
+              <h3>Michael Jordan</h3>
+              <span class="coleccion-count" data-coleccion-count="jordan"></span>
             </div>
-            <div class="marca-img-wrap">
-              <img src="img/optimizadas/productos/Babasonicos_3.webp" alt="Babasónicos — ARTGUN" loading="lazy">
+          </button>
+
+          <button class="coleccion-card fade-in fade-in-delay-2" data-coleccion="boca" type="button" aria-label="Ver colección Boca Juniors">
+            <div class="coleccion-card-bg" style="background-image:url('img/optimizadas/productos/Boca El Corazón del Templo 3.webp')"></div>
+            <div class="coleccion-card-overlay" style="--col1:#003087;--col2:#f5c518"></div>
+            <div class="coleccion-card-content">
+              <span class="coleccion-eyebrow">Fútbol</span>
+              <h3>Boca Juniors</h3>
+              <span class="coleccion-count" data-coleccion-count="boca"></span>
             </div>
-          </div>
+          </button>
+
+          <button class="coleccion-card fade-in fade-in-delay-3" data-coleccion="river" type="button" aria-label="Ver colección River Plate">
+            <div class="coleccion-card-bg" style="background-image:url('img/optimizadas/productos/Estadio Monumental 3.webp')"></div>
+            <div class="coleccion-card-overlay" style="--col1:#cc0000;--col2:#fff"></div>
+            <div class="coleccion-card-content">
+              <span class="coleccion-eyebrow">Fútbol</span>
+              <h3>River Plate</h3>
+              <span class="coleccion-count" data-coleccion-count="river"></span>
+            </div>
+          </button>
+
+          <button class="coleccion-card fade-in" data-coleccion="racing" type="button" aria-label="Ver colección Racing Club">
+            <div class="coleccion-card-bg" style="background-image:url('img/optimizadas/productos/El_Cilindro 3.webp')"></div>
+            <div class="coleccion-card-overlay" style="--col1:#00a0e3;--col2:#fff"></div>
+            <div class="coleccion-card-content">
+              <span class="coleccion-eyebrow">Fútbol</span>
+              <h3>Racing Club</h3>
+              <span class="coleccion-count" data-coleccion-count="racing"></span>
+            </div>
+          </button>
+
+          <button class="coleccion-card fade-in fade-in-delay-1" data-coleccion="san-lorenzo" type="button" aria-label="Ver colección San Lorenzo">
+            <div class="coleccion-card-bg" style="background-image:url('img/optimizadas/productos/San lorenz- collage 3.webp')"></div>
+            <div class="coleccion-card-overlay" style="--col1:#1a1a6e;--col2:#c8102e"></div>
+            <div class="coleccion-card-content">
+              <span class="coleccion-eyebrow">Fútbol</span>
+              <h3>San Lorenzo</h3>
+              <span class="coleccion-count" data-coleccion-count="san-lorenzo"></span>
+            </div>
+          </button>
+
+          <button class="coleccion-card fade-in fade-in-delay-2" data-coleccion="messi" type="button" aria-label="Ver colección Messi">
+            <div class="coleccion-card-bg" style="background-image:url('img/optimizadas/productos/messi goat 3.webp')"></div>
+            <div class="coleccion-card-overlay" style="--col1:#74acdf;--col2:#fff"></div>
+            <div class="coleccion-card-content">
+              <span class="coleccion-eyebrow">Fútbol</span>
+              <h3>Messi</h3>
+              <span class="coleccion-count" data-coleccion-count="messi"></span>
+            </div>
+          </button>
+
+          <button class="coleccion-card fade-in fade-in-delay-3" data-coleccion="redondos" type="button" aria-label="Ver colección Los Redondos">
+            <div class="coleccion-card-bg" style="background-image:url('img/optimizadas/productos/Poster Los Redondos 3.webp')"></div>
+            <div class="coleccion-card-overlay" style="--col1:#1a1a1a;--col2:#d9232e"></div>
+            <div class="coleccion-card-content">
+              <span class="coleccion-eyebrow">Música</span>
+              <h3>Patricio Rey</h3>
+              <span class="coleccion-count" data-coleccion-count="redondos"></span>
+            </div>
+          </button>
+
+          <button class="coleccion-card fade-in" data-coleccion="airbag" type="button" aria-label="Ver colección Airbag">
+            <div class="coleccion-card-bg" style="background-image:url('img/optimizadas/productos/Airbag – Hermandad en Blanco y Negro 3.webp')"></div>
+            <div class="coleccion-card-overlay" style="--col1:#111;--col2:#888"></div>
+            <div class="coleccion-card-content">
+              <span class="coleccion-eyebrow">Música</span>
+              <h3>Airbag</h3>
+              <span class="coleccion-count" data-coleccion-count="airbag"></span>
+            </div>
+          </button>
+
+          <button class="coleccion-card fade-in fade-in-delay-1" data-coleccion="michael-jackson" type="button" aria-label="Ver colección Michael Jackson">
+            <div class="coleccion-card-bg" style="background-image:url('img/optimizadas/productos/michael gold mockup 3.webp')"></div>
+            <div class="coleccion-card-overlay" style="--col1:#c9a84c;--col2:#111"></div>
+            <div class="coleccion-card-content">
+              <span class="coleccion-eyebrow">Música</span>
+              <h3>Michael Jackson</h3>
+              <span class="coleccion-count" data-coleccion-count="michael-jackson"></span>
+            </div>
+          </button>
 
         </div>
-
       </div>
+    </section>
+
+    <!-- Panel de colección -->
+    <div class="coleccion-panel" id="coleccionPanel" role="dialog" aria-modal="true" aria-labelledby="coleccionPanelTitulo" hidden>
+      <div class="coleccion-panel-header" id="coleccionPanelHeader">
+        <div class="coleccion-panel-header-content">
+          <span class="coleccion-panel-eyebrow" id="coleccionPanelEyebrow"></span>
+          <h2 class="coleccion-panel-titulo" id="coleccionPanelTitulo"></h2>
+          <p class="coleccion-panel-desc" id="coleccionPanelDesc"></p>
+        </div>
+        <button class="coleccion-panel-cerrar" id="coleccionPanelCerrar" type="button" aria-label="Cerrar colección">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m18 6-12 12M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="coleccion-panel-body">
+        <div class="coleccion-panel-grid productos-grid" id="coleccionPanelGrid"></div>
+      </div>
+    </div>
+    <div class="coleccion-panel-backdrop" id="coleccionPanelBackdrop"></div>
     </section>
 
     <!-- ===========================
