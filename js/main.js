@@ -823,12 +823,15 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
+    const quedanMas = cantidadActual < productosFiltrados.length;
+    const sentinel = quedanMas ? '<div id="catalogoSentinel"></div>' : '';
+
     grid.innerHTML = productosVisibles.map(crearTarjetaProducto).join('') +
-      (mostrarPersonalizada ? crearTarjetaPersonalizada() : '');
+      (mostrarPersonalizada ? crearTarjetaPersonalizada() : '') +
+      sentinel;
     actualizarTarjetaPersonalizada();
 
-    const quedanMas = cantidadActual < productosFiltrados.length;
-    botonVerMas.hidden = !quedanMas;
+    botonVerMas.hidden = true;
     progresoCatalogo.textContent = quedanMas
       ? `Mostrando ${cantidadActual} de ${productosFiltrados.length} productos`
       : `Mostrando ${productosFiltrados.length} productos`;
@@ -838,13 +841,12 @@ document.addEventListener('DOMContentLoaded', () => {
         el.style.transitionDelay = `${Math.min(i % 8, 7) * 45}ms`;
         observer.observe(el);
       });
+      const sentinelEl = document.getElementById('catalogoSentinel');
+      if (sentinelEl) scrollObserver.observe(sentinelEl);
     });
   }
 
-  document.getElementById('catalogoVerMas').addEventListener('click', () => {
-    cantidadVisibleProductos += CANTIDAD_EXTRA_PRODUCTOS;
-    renderizarProductos();
-  });
+  document.getElementById('catalogoVerMas').hidden = true;
 
   /* =============================
      FILTROS
@@ -885,6 +887,13 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+  const scrollObserver = new IntersectionObserver((entries) => {
+    if (entries[0].isIntersecting) {
+      cantidadVisibleProductos += CANTIDAD_EXTRA_PRODUCTOS;
+      renderizarProductos();
+    }
+  }, { rootMargin: '0px 0px 200px 0px' });
 
   document.querySelectorAll('.fade-in, .reveal-left, .reveal-right, .reveal-scale').forEach(el => observer.observe(el));
 
