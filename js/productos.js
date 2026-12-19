@@ -1229,9 +1229,10 @@ const PRODUCTOS = [
     id: 120,
     nombre: "Boca — Vía Láctea sobre el Templo",
     descripcion: "La noche celeste de La Bombonera bajo una vía láctea en una escena cósmica.",
-    categoria: "arte",
+    categoria: "futbol",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/optimizadas/productos/Boca – Vía Láctea sobre el Templo.webp",
+    imagenPrincipal: "img/optimizadas/productos/Boca – Vía Láctea sobre e3l Templo.webp",
+    imagenSecundaria: "img/optimizadas/productos/Boca – Vía Láctea sobre el Templo.webp",
     disponible: true
   },
   {
@@ -1451,15 +1452,7 @@ const PRODUCTOS = [
     imagenSecundaria: "img/optimizadas/productos/Vuelo 23 - Jordan.webp",
     disponible: true
   },
-  {
-    id: 143,
-    nombre: "Boca — Vía Láctea sobre el Templo",
-    descripcion: "La noche de La Bombonera iluminada por el cielo y una vía láctea.",
-    categoria: "arte",
-    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/optimizadas/productos/Boca – Vía Láctea sobre e3l Templo.webp",
-    disponible: true
-  },
+
   {
     id: 144,
     nombre: "San Lorenzo — Escudo Editorial",
