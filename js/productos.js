@@ -1768,6 +1768,566 @@ const PRODUCTOS = [
     imagenPrincipal: "img/optimizadas/productos/Slam Dunk - Hanamichi Sakuragi Volcada 3.webp",
     imagenSecundaria: "img/optimizadas/productos/Slam Dunk - Hanamichi Sakuragi Volcada.webp",
     disponible: true
+  },
+  {
+    id: 175,
+    nombre: "Akatsuki — Círculo Grupal",
+    descripcion: "Los miembros de la Akatsuki vistos desde abajo en una composición circular e intimidante.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Akatsuki — Círculo grupal desde abajo 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Akatsuki — Círculo grupal desde abajo.webp",
+    disponible: true
+  },
+  {
+    id: 176,
+    nombre: "Ataque de Titanes — Titán Fundador",
+    descripcion: "El Titán Fundador emerge entre nubes con su esqueleto colosal en una escena apocalíptica.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Ataque de titanes - Titán Fundador — Esqueleto colosal entre nubes 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Ataque de titanes - Titán Fundador — Esqueleto colosal entre nubes.webp",
+    disponible: true
+  },
+  {
+    id: 177,
+    nombre: "Attack on Titan — Titanes Tsukuyomi",
+    descripcion: "Composición oscura y épica de los titanes bajo una luna roja estilo Tsukuyomi.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Attack on Titan – Titanes Tsukuyomi 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Attack on Titan – Titanes Tsukuyomi.webp",
+    disponible: true
+  },
+  {
+    id: 178,
+    nombre: "Babasónicos — Pasado, Presente y Futuro",
+    descripcion: "Póster editorial que recorre la historia de Babasónicos a través de sus distintas etapas.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Babasónicos - Pasado, presente y futuro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Babasónicos - Pasado, presente y futuro.webp",
+    disponible: true
+  },
+  {
+    id: 179,
+    nombre: "Better Call Saul — It's All Good Man",
+    descripcion: "Póster inspirado en Better Call Saul con la icónica frase y estética de abogado de barrio.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Better Call Saul – It's All Good Man 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Better Call Saul – It's All Good Man.webp",
+    disponible: true
+  },
+  {
+    id: 180,
+    nombre: "Better Call Saul — Showtime",
+    descripcion: "Diseño cinematográfico de Better Call Saul con la estética visual de la serie.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Better Call Saul – Showtime 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Better Call Saul – Showtime.webp",
+    disponible: true
+  },
+  {
+    id: 181,
+    nombre: "Billie Eilish — Retrato Gris",
+    descripcion: "Retrato de Billie Eilish con reproductores flotantes en una composición editorial de tono gris.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Billie Eilish — Retrato con reproductores flotantes en tono gris 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Billie Eilish — Retrato con reproductores flotantes en tono gris.webp",
+    disponible: true
+  },
+  {
+    id: 182,
+    nombre: "Bruno Mars — Póster Rosa",
+    descripcion: "Bruno Mars con campera de cuero y rayos en un póster de fondo rosa vibrante.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Bruno Mars — Póster rosa con campera de cuero y rayos 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Bruno Mars — Póster rosa con campera de cuero y rayos.webp",
+    disponible: true
+  },
+  {
+    id: 183,
+    nombre: "Callejeros — Pato Fontanet",
+    descripcion: "Retrato editorial de Pato Fontanet, voz y alma de Callejeros, con estética de rock nacional.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Callejeros - Pato fontanet 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Callejeros - Pato fontanet.webp",
+    disponible: true
+  },
+  {
+    id: 184,
+    nombre: "Callejeros — Retrato B&N",
+    descripcion: "Retrato en blanco y negro de Callejeros con sombrero tramado y sombras sobre el rostro.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Callejeros - Retrato B&N — Sombrero tramado y sombras sobre el rostro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Callejeros - Retrato B&N — Sombrero tramado y sombras sobre el rostro.webp",
+    disponible: true
+  },
+  {
+    id: 185,
+    nombre: "Charly García — Humo Celeste",
+    descripcion: "Retrato de Charly García envuelto en humo celeste, con una estética mística y rockera.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Charly García – Humo Celeste 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Charly García – Humo Celeste.webp",
+    disponible: true
+  },
+  {
+    id: 186,
+    nombre: "Coraje, el Perro Cobarde — Villanos de Ningún Lugar",
+    descripcion: "Los villanos más icónicos de Coraje, el Perro Cobarde reunidos en una composición de terror retro.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Coraje, el perro cobarde - Villanos de Ningún Lugar 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Coraje, el perro cobarde - Villanos de Ningún Lugar.webp",
+    disponible: true
+  },
+  {
+    id: 187,
+    nombre: "El Niño con el Pijama de Rayas — Alambrada y Color",
+    descripcion: "Escena emotiva de El Niño con el Pijama de Rayas con alambrada y destellos de color.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/El Niño con el Pijama de Rayas – Alambrada y Color 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/El Niño con el Pijama de Rayas – Alambrada y Color.webp",
+    disponible: true
+  },
+  {
+    id: 188,
+    nombre: "El Padrino — Hilos del Poder",
+    descripcion: "Composición inspirada en El Padrino con la metáfora de los hilos que mueven el poder.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/El Padrino – Hilos del Poder 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/El Padrino – Hilos del Poder.webp",
+    disponible: true
+  },
+  {
+    id: 189,
+    nombre: "Escaleras — Silueta Solitaria",
+    descripcion: "Silueta solitaria en una estructura geométrica de escaleras en blanco y negro.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Escaleras — Silueta solitaria en estructura geométrica B&N 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Escaleras — Silueta solitaria en estructura geométrica B&N.webp",
+    disponible: true
+  },
+  {
+    id: 190,
+    nombre: "Harry Potter — Bosque de Azkaban",
+    descripcion: "Escena oscura y mágica del bosque de Azkaban con una estética cinematográfica.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Harry Potter – Bosque de Azkaban 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Harry Potter – Bosque de Azkaban.webp",
+    disponible: true
+  },
+  {
+    id: 191,
+    nombre: "Harry Potter — La Cámara Secreta",
+    descripcion: "Póster inspirado en La Cámara Secreta con una composición mágica y misteriosa.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Harry Potter – La Cámara Secreta poster 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Harry Potter – La Cámara Secreta poster.webp",
+    disponible: true
+  },
+  {
+    id: 192,
+    nombre: "Her — Es un Nuevo Mundo",
+    descripcion: "Escena de la película Her con la frase \"Es un nuevo mundo\" y una estética futurista y melancólica.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Her - Es un nuevo mundo 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Her - Es un nuevo mundo.webp",
+    disponible: true
+  },
+  {
+    id: 193,
+    nombre: "Her — Banca de Concreto",
+    descripcion: "Escena de Her con el protagonista en una banca de concreto, en una composición urbana y solitaria.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Her (banca de concreto) 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Her (banca de concreto).webp",
+    disponible: true
+  },
+  {
+    id: 194,
+    nombre: "Intoxicados — Llamada de Medianoche",
+    descripcion: "Póster de Intoxicados inspirado en la canción No tengo gas, con estética de rock urbano.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Intoxicados – Llamada de Medianoche (No tengo gas) 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Intoxicados – Llamada de Medianoche (No tengo gas).webp",
+    disponible: true
+  },
+  {
+    id: 195,
+    nombre: "Itachi — En el Tejado con Luna Roja",
+    descripcion: "Itachi Uchiha sobre un tejado bajo una luna roja rodeado de cuervos en una escena nocturna.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Itachi — En el tejado con luna roja y cuervos 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Itachi — En el tejado con luna roja y cuervos.webp",
+    disponible: true
+  },
+  {
+    id: 196,
+    nombre: "Itachi — Perfil Oscuro con Destello Arcóiris",
+    descripcion: "Perfil de Itachi Uchiha en sombras con un destello arcóiris que atraviesa la composición.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Itachi — Perfil oscuro con destello arcóiris 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Itachi — Perfil oscuro con destello arcóiris.webp",
+    disponible: true
+  },
+  {
+    id: 197,
+    nombre: "Itachi — Póster Rojo y Negro con Cuervos",
+    descripcion: "Póster de Itachi Uchiha en rojo y negro con cuervos y luna, de estética intensa y oscura.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Itachi — Póster rojo y negro con cuervos y luna 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Itachi — Póster rojo y negro con cuervos y luna.webp",
+    disponible: true
+  },
+  {
+    id: 198,
+    nombre: "Jordan — The GOAT",
+    descripcion: "Homenaje a Michael Jordan como el mejor de todos los tiempos, con una composición deportiva y editorial.",
+    categoria: "basquet",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Jordan – The GOAT 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Jordan – The GOAT.webp",
+    disponible: true
+  },
+  {
+    id: 199,
+    nombre: "Jordan — Versión Cómic",
+    descripcion: "Michael Jordan reinterpretado con estética de cómic y colores vibrantes.",
+    categoria: "basquet",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/jordan – Versión cómic 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Jordan – Versión cómic.webp",
+    disponible: true
+  },
+  {
+    id: 200,
+    nombre: "La Lista de Schindler — Memoria en Blanco y Negro",
+    descripcion: "Homenaje a La Lista de Schindler con una composición en blanco y negro de gran impacto emocional.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/La Lista de Schindler – Memoria en Blanco y Negro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/La Lista de Schindler – Memoria en Blanco y Negro.webp",
+    disponible: true
+  },
+  {
+    id: 201,
+    nombre: "Los Piojos — Civilización en Vivo",
+    descripcion: "Los Piojos en escena durante Civilización, capturados en una composición de concierto.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Los Piojos – Civilización en Vivo 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Los Piojos – Civilización en Vivo.webp",
+    disponible: true
+  },
+  {
+    id: 202,
+    nombre: "Los Piojos — Ritual Celeste",
+    descripcion: "Los Piojos en una composición de tonos celestes que evoca la mística de sus recitales.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Los Piojos – Ritual Celeste 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Los Piojos – Ritual Celeste.webp",
+    disponible: true
+  },
+  {
+    id: 203,
+    nombre: "Los Soprano — Edición Especial",
+    descripcion: "Póster de Los Soprano con los personajes principales en una composición de edición especial.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Los Soprano – Edición Especial 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Los Soprano – Edición Especial.webp",
+    disponible: true
+  },
+  {
+    id: 204,
+    nombre: "Messi y Maradona — Herencia",
+    descripcion: "Composición que une a Messi y Maradona en un homenaje a la herencia del fútbol argentino.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Messi y Maradona - Herencia 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Messi y Maradona - Herencia.webp",
+    disponible: true
+  },
+  {
+    id: 205,
+    nombre: "Metallica — Abducción en Vancouver",
+    descripcion: "Póster de Metallica inspirado en su concierto en Vancouver con una estética de abducción.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Metallica – Abducción en Vancouver 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Metallica – Abducción en Vancouver.webp",
+    disponible: true
+  },
+  {
+    id: 206,
+    nombre: "Mónaco — Gran Premio Retro",
+    descripcion: "Póster retro del Gran Premio de Mónaco con una estética vintage de los años dorados de la F1.",
+    categoria: "f1",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Mónaco - Gran Premio Retro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Mónaco - Gran Premio Retro.webp",
+    disponible: true
+  },
+  {
+    id: 207,
+    nombre: "Mosaico Musical — Esfera Digital",
+    descripcion: "Composición abstracta de una esfera digital formada por elementos musicales y visuales.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Mosaico Musical - Esfera Digital 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Mosaico Musical - Esfera Digital.webp",
+    disponible: true
+  },
+  {
+    id: 208,
+    nombre: "Nana — Black Stones en Tokyo Dome",
+    descripcion: "Homenaje al anime Nana con los Black Stones tocando en el Tokyo Dome, en una escena épica.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Nana – Black Stones en Tokyo Dome 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Nana – Black Stones en Tokyo Dome.webp",
+    disponible: true
+  },
+  {
+    id: 209,
+    nombre: "Naruto — Itachi en la Nieve (Horizontal)",
+    descripcion: "Itachi Uchiha en una composición horizontal bajo la nieve, con una estética fría y melancolólica.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Naruto – Itachi en la Nieve (Horizontal) 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Naruto – Itachi en la Nieve (Horizontal).webp",
+    disponible: true
+  },
+  {
+    id: 210,
+    nombre: "Naruto — Itachi Uchiha (Capa Akatsuki)",
+    descripcion: "Itachi Uchiha con la capa de la Akatsuki en una composición oscura y poderosa.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Naruto – Itachi Uchiha (Capa Akatsuki) 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Naruto – Itachi Uchiha (Capa Akatsuki).webp",
+    disponible: true
+  },
+  {
+    id: 211,
+    nombre: "Naruto — Itachi Uchiha (Invocación de Cuervos)",
+    descripcion: "Itachi invocando cuervos en una escena de gran intensidad visual y narrativa.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Naruto – Itachi Uchiha (Invocación de Cuervos) 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Naruto – Itachi Uchiha (Invocación de Cuervos).webp",
+    disponible: true
+  },
+  {
+    id: 212,
+    nombre: "Naruto — Itachi Uchiha (Retrato Oscuro)",
+    descripcion: "Retrato oscuro de Itachi Uchiha con una composición de alto contraste y profundidad.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Naruto – Itachi Uchiha (Retrato Oscuro) 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Naruto – Itachi Uchiha (Retrato Oscuro).webp",
+    disponible: true
+  },
+  {
+    id: 213,
+    nombre: "Naruto — Itachi Uchiha (Revista Ikigai)",
+    descripcion: "Itachi Uchiha presentado con estética de revista Ikigai, entre filosofía y poder.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Naruto – Itachi Uchiha (Revista Ikigai) 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Naruto – Itachi Uchiha (Revista Ikigai).webp",
+    disponible: true
+  },
+  {
+    id: 214,
+    nombre: "Naruto — Itachi Uchiha & Susanoo",
+    descripcion: "Itachi Uchiha invocando a Susanoo en una composición épica de tonos rojos y azules.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Naruto – Itachi Uchiha & Susanoo 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Naruto – Itachi Uchiha & Susanoo.webp",
+    disponible: true
+  },
+  {
+    id: 215,
+    nombre: "Naruto — Itachi Uchiha",
+    descripcion: "Póster clásico de Itachi Uchiha con una composición editorial y estética de anime.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Naruto – Itachi Uchiha 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Naruto – Itachi Uchiha.webp",
+    disponible: true
+  },
+  {
+    id: 216,
+    nombre: "Naruto — Pain Ciudad de la Lluvia",
+    descripcion: "Pain en la Ciudad de la Lluvia, con una composición oscura y lluviosa de gran impacto visual.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Naruto – Pain Ciudad de la Lluvia 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Naruto – Pain Ciudad de la Lluvia.webp",
+    disponible: true
+  },
+  {
+    id: 217,
+    nombre: "Nirvana — Amarillo",
+    descripcion: "Póster de Nirvana con una estética amarilla vibrante y tipografía bold del rock alternativo.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Nirvana - Amarillo 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Nirvana - Amarillo.webp",
+    disponible: true
+  },
+  {
+    id: 218,
+    nombre: "One Piece — Luffy con Casco Vikingo",
+    descripcion: "Luffy con capa roja y casco vikingo en la nieve, en una composición aventurera y colorida.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/One piece -Luffy — Capa roja con casco vikingo en la nieve 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/One piece -Luffy — Capa roja con casco vikingo en la nieve.webp",
+    disponible: true
+  },
+  {
+    id: 219,
+    nombre: "One Piece — Rumbo a las Nubes",
+    descripcion: "Composición épica de One Piece con los personajes rumbo a las nubes en una aventura sin límites.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/One Piece – Rumbo a las Nubes 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/One Piece – Rumbo a las Nubes.webp",
+    disponible: true
+  },
+  {
+    id: 220,
+    nombre: "One Piece — Zoro Cristal Roto",
+    descripcion: "Zoro de One Piece en una composición de cristal roto con tonos intensos y dinámicos.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/One Piece – Zoro Cristal Roto 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/One Piece – Zoro Cristal Roto.webp",
+    disponible: true
+  },
+  {
+    id: 221,
+    nombre: "Pain — Mirada Rinnegan",
+    descripcion: "Pain con su mirada Rinnegan asomando tras el cuello de la capa Akatsuki, en una escena oscura.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Pain — Mirada Rinnegan tras el cuello Akatsuki 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Pain — Mirada Rinnegan tras el cuello Akatsuki.webp",
+    disponible: true
+  },
+  {
+    id: 222,
+    nombre: "Pain — Tendo con Rinnegan y Escombros",
+    descripcion: "Pain Tendo con los ojos Rinnegan entre escombros en una composición devastadora.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Pain — Tendo con Rinnegan y escombros 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Pain — Tendo con Rinnegan y escombros.webp",
+    disponible: true
+  },
+  {
+    id: 223,
+    nombre: "Pánico y Locura en Las Vegas — Ilustración Retro",
+    descripcion: "Ilustración retro inspirada en Miedo y Asco en Las Vegas con una estética psicodélica de época.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Pánico y locura en Las Vegas - Ilustración Retro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Pánico y locura en Las Vegas - Ilustración Retro.webp",
+    disponible: true
+  },
+  {
+    id: 224,
+    nombre: "Pánico y Locura en Las Vegas — Psicodelia",
+    descripcion: "Versión psicodélica de Miedo y Asco en Las Vegas con colores explosivos y composición alucinante.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Pánico y locura en Las Vegas - Psicodelia 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Pánico y locura en Las Vegas - Psicodelia.webp",
+    disponible: true
+  },
+  {
+    id: 225,
+    nombre: "Pink Floyd — Collage Psicodélico",
+    descripcion: "Collage psicodélico de Pink Floyd con imágenes icónicas de la banda y su universo visual.",
+    categoria: "cine-musica",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Pink Floyd – Collage Psicodélico 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Pink Floyd – Collage Psicodélico.webp",
+    disponible: true
+  },
+  {
+    id: 226,
+    nombre: "Puente — Arquitectura Atirantada",
+    descripcion: "Composición en blanco y negro de un puente atirantado con líneas geométricas y elegancia estructural.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Puente — Arquitectura atirantada en blanco y negro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Puente — Arquitectura atirantada en blanco y negro.webp",
+    disponible: true
+  },
+  {
+    id: 227,
+    nombre: "Retrato B&N — Sombrero Tramado",
+    descripcion: "Retrato en blanco y negro con sombrero tramado y sombras sobre el rostro, de estética cinematográfica.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Retrato B&N — Sombrero tramado y sombras sobre el rostro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Retrato B&N — Sombrero tramado y sombras sobre el rostro.webp",
+    disponible: true
+  },
+  {
+    id: 228,
+    nombre: "Ryu — Street Fighter",
+    descripcion: "Póster de Ryu de Street Fighter con una composición de combate y estética de videojuego clásico.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Ryu – Street Fighter 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Ryu – Street Fighter.webp",
+    disponible: true
+  },
+  {
+    id: 229,
+    nombre: "Scarface — Imperio Neón",
+    descripcion: "Tony Montana en una composición neón que evoca el poder y la caída del imperio de Scarface.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Scarface – Imperio Neón 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Scarface – Imperio Neón.webp",
+    disponible: true
+  },
+  {
+    id: 230,
+    nombre: "Slam Dunk — Shohoku",
+    descripcion: "El equipo Shohoku de Slam Dunk en una composición grupal dinámica y llena de energía.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Slam Dunk – Shohoku 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Slam Dunk – Shohoku.webp",
+    disponible: true
   }
 ];
 
