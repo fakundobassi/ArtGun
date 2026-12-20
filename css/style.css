@@ -725,6 +725,9 @@ ul {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 32px 24px;
+  content-visibility: auto;
+  contain-intrinsic-size: 0 3200px;
+  min-height: 400px;
 }
 
 .catalogo-ver-mas-wrap {

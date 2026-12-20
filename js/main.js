@@ -41,6 +41,13 @@ document.addEventListener('DOMContentLoaded', () => {
   let cantidadVisibleProductos = CANTIDAD_INICIAL_PRODUCTOS;
   let imagenPersonalizada = null;
   let urlImagenPersonalizada = '';
+  let catalogoRenderizado = false;
+  function asegurarCatalogoRenderizado() {
+    if (!catalogoRenderizado) {
+      catalogoRenderizado = true;
+      renderizarProductos();
+    }
+  }
 
   const CATEGORIAS_LABELS = {
     'cine-musica': 'Música',
@@ -858,6 +865,7 @@ document.addEventListener('DOMContentLoaded', () => {
       categoriaActiva = btn.dataset.categoria;
       cantidadVisibleProductos = CANTIDAD_INICIAL_PRODUCTOS;
       renderizarProductos();
+
     });
   });
 
@@ -873,6 +881,7 @@ document.addEventListener('DOMContentLoaded', () => {
       textoBusqueda = e.target.value.trim();
       cantidadVisibleProductos = CANTIDAD_INICIAL_PRODUCTOS;
       renderizarProductos();
+
     }, 280);
   });
 
@@ -900,22 +909,22 @@ document.addEventListener('DOMContentLoaded', () => {
   /* =============================
      RENDERIZADO INICIAL
      ============================= */
-  renderizarProductos();
-     const productoCompartido = window.location.hash.match(/^#producto-(\d+)$/);
-     if (productoCompartido) {
-       const producto = PRODUCTOS.find(item => String(item.id) === productoCompartido[1]);
-       const tarjeta = producto && grid.querySelector(`.producto-card[data-id="${producto.id}"]`);
-       if (producto && tarjeta) abrirDetalleProducto(producto, tarjeta);
-     }
+  asegurarCatalogoRenderizado();
+  const productoCompartido = window.location.hash.match(/^#producto-(\d+)$/);
+  if (productoCompartido) {
+    const producto = PRODUCTOS.find(item => String(item.id) === productoCompartido[1]);
+    const tarjeta = producto && grid.querySelector(`.producto-card[data-id="${producto.id}"]`);
+    if (producto && tarjeta) abrirDetalleProducto(producto, tarjeta);
+  }
 
   /* =============================
-     COLECCIONES
+     COLECCIONES TEMÁTICAS
      ============================= */
   const COLECCIONES = {
     'dragon-ball': {
       nombre: 'Dragon Ball',
       eyebrow: 'Anime',
-      desc: 'Los guerreros más poderosos del universo, en cuadros de colección.',
+      desc: 'Goku, Freezer y las sagas más épicas del anime. Un universo de poder y acción.',
       imagen: 'img/optimizadas/productos/gohan se enoja_3.webp',
       ids: [4, 5, 72]
     },
@@ -1086,12 +1095,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
-      const target = document.querySelector(this.getAttribute('href'));
-      if (target) {
-        e.preventDefault();
-        const targetY = target.getBoundingClientRect().top + window.pageYOffset - 84;
-        window.scrollTo({ top: targetY, behavior: 'smooth' });
-      }
+      const targetId = this.getAttribute('href');
+      if (!targetId || targetId.length < 2) return;
+      const target = document.querySelector(targetId);
+      if (!target) return;
+      e.preventDefault();
+
+      const targetY = target.getBoundingClientRect().top + window.pageYOffset - 84;
+      window.scrollTo({ top: targetY, behavior: 'smooth' });
     });
   });
 

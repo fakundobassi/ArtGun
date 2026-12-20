@@ -1974,12 +1974,12 @@ const PRODUCTOS = [
   },
   {
     id: 196,
-    nombre: "Itachi — Perfil Oscuro con Destello Arcóiris",
-    descripcion: "Perfil de Itachi Uchiha en sombras con un destello arcóiris que atraviesa la composición.",
+    nombre: "Itachi — Perfil Oscuro con Destello Arcoíris",
+    descripcion: "Perfil de Itachi Uchiha en sombras con un destello arcoíris que atraviesa la composición.",
     categoria: "otros",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/optimizadas/productos/Itachi — Perfil oscuro con destello arcóiris 3.webp",
-    imagenSecundaria: "img/optimizadas/productos/Itachi — Perfil oscuro con destello arcóiris.webp",
+    imagenPrincipal: "img/optimizadas/productos/Itachi — Perfil oscuro con destello arcoíris 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Itachi — Perfil oscuro con destello arcoíris.webp",
     disponible: true
   },
   {
