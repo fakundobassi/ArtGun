@@ -22,13 +22,13 @@
 const VARIANTES = {
   plastico: {
     medida: "30x40 cm",
-    precio: 28900,
+    precio: 29900,
     tipo: "Marco de plástico",
     coloresMarco: ["Rojo", "Azul", "Blanco", "Negro"]
   },
   enchapado: {
     medida: "40x50 cm",
-    precio: 35000,
+    precio: 29900,
     tipo: "Marco enchapado",
     coloresMarco: ["Dorado", "Plateado"],
     disponible: false
