@@ -1808,8 +1808,8 @@ const PRODUCTOS = [
     descripcion: "Póster inspirado en Better Call Saul con la icónica frase y estética de abogado de barrio.",
     categoria: "cine",
     variantes: [VARIANTES.plastico, VARIANTES.enchapado],
-    imagenPrincipal: "img/optimizadas/productos/Better Call Saul – It's All Good Man 3.webp",
-    imagenSecundaria: "img/optimizadas/productos/Better Call Saul – It's All Good Man.webp",
+    imagenPrincipal: "img/optimizadas/productos/Better Call Saul – It’s All Good Man 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Better Call Saul – It’s All Good Man.webp",
     disponible: true
   },
   {

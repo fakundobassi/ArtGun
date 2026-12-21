@@ -725,10 +725,46 @@ ul {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 32px 24px;
-  content-visibility: auto;
-  contain-intrinsic-size: 0 3200px;
   min-height: 400px;
 }
+
+/* --- Estilos para el Ordenamiento --- */
+.ordenar-wrap {
+  position: relative;
+  max-width: 240px;
+  margin-top: 20px;
+}
+
+#ordenarSelect {
+  appearance: none;
+  width: 100%;
+  padding: 12px 40px 12px 16px;
+  border: 1.5px solid var(--negro);
+  background-color: var(--blanco);
+  font-family: var(--font-cuerpo);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--negro);
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 16px;
+  border-radius: var(--border-radius);
+  transition: var(--transition);
+}
+
+#ordenarSelect:hover {
+  background-color: var(--gris-claro);
+  border-color: var(--rojo);
+}
+
+#ordenarSelect:focus {
+  outline: none;
+  border-color: var(--rojo);
+  box-shadow: 0 0 0 3px rgba(217, 39, 39, 0.1);
+}
+
 
 .catalogo-ver-mas-wrap {
   display: flex;

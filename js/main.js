@@ -39,6 +39,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const CANTIDAD_INICIAL_PRODUCTOS = 12;
   const CANTIDAD_EXTRA_PRODUCTOS = 12;
   let cantidadVisibleProductos = CANTIDAD_INICIAL_PRODUCTOS;
+  let ordenActual = 'recientes';
+
   let imagenPersonalizada = null;
   let urlImagenPersonalizada = '';
   let catalogoRenderizado = false;
@@ -803,12 +805,22 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   function renderizarProductos() {
-    const productosFiltrados = PRODUCTOS.filter(p => {
+    let productosFiltrados = [...PRODUCTOS].filter(p => {
       const matchCategoria = categoriaActiva === 'todos' || p.categoria === categoriaActiva;
       const matchBusqueda  = p.nombre.toLowerCase().includes(textoBusqueda.toLowerCase()) ||
                              p.descripcion.toLowerCase().includes(textoBusqueda.toLowerCase());
       return matchCategoria && matchBusqueda;
     });
+
+    if (ordenActual === 'recientes') {
+      productosFiltrados.sort((a, b) => b.id - a.id);
+    } else if (ordenActual === 'antiguos') {
+      productosFiltrados.sort((a, b) => a.id - b.id);
+    } else if (ordenActual === 'az') {
+      productosFiltrados.sort((a, b) => a.nombre.localeCompare(b.nombre));
+    } else if (ordenActual === 'za') {
+      productosFiltrados.sort((a, b) => b.nombre.localeCompare(a.nombre));
+    }
 
     const busquedaPersonalizada = /personal|imagen|foto|tu cuadro/.test(textoBusqueda.toLowerCase());
     const mostrarPersonalizada = !textoBusqueda || busquedaPersonalizada;
@@ -867,6 +879,15 @@ document.addEventListener('DOMContentLoaded', () => {
       renderizarProductos();
 
     });
+  });
+
+  /* =============================
+     ORDENAR
+     ============================= */
+  const ordenarSelect = document.getElementById('ordenarSelect');
+  ordenarSelect.addEventListener('change', (e) => {
+    ordenActual = e.target.value;
+    renderizarProductos();
   });
 
   /* =============================
