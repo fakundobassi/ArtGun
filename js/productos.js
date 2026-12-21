@@ -2321,6 +2321,436 @@ const PRODUCTOS = [
     imagenPrincipal: "img/optimizadas/productos/Slam Dunk – Shohoku 3.webp",
     imagenSecundaria: "img/optimizadas/productos/Slam Dunk – Shohoku.webp",
     disponible: true
+  },
+  {
+    id: 231,
+    nombre: "Fotografía sin título",
+    descripcion: "Imagen sin metadatos disponibles.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/20261219_230111_063.webp",
+    imagenSecundaria: "img/optimizadas/productos/20261219_230111_063.webp",
+    disponible: true
+  },
+  {
+    id: 232,
+    nombre: "Pasillo de arcos en blanco y negro",
+    descripcion: "Pasillo de arcos con luces cenitales en composición arquitectónica monocromática.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Arquitectura - Pasillo de arcos en blanco y negro con luces cenitales 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Arquitectura - Pasillo de arcos en blanco y negro con luces cenitales.webp",
+    disponible: true
+  },
+  {
+    id: 233,
+    nombre: "Figura con halo rojo y esfera",
+    descripcion: "Arte conceptual con figura, halo rojo y esfera sobre fondo gris.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Arte conceptual - Figura con halo rojo y esfera sobre fondo gris 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Arte conceptual - Figura con halo rojo y esfera sobre fondo gris.webp",
+    disponible: true
+  },
+  {
+    id: 234,
+    nombre: "Busto con corona de espinas",
+    descripcion: "Arte sacro: busto con corona de espinas dorada sobre fondo ocre.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Arte sacro - Busto con corona de espinas dorada sobre fondo ocre 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Arte sacro - Busto con corona de espinas dorada sobre fondo ocre.webp",
+    disponible: true
+  },
+  {
+    id: 235,
+    nombre: "Bandada en movimiento",
+    descripcion: "Bandada en movimiento, barrido monocromático.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Bandada en movimiento – Barrido monocromático 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Bandada en movimiento – Barrido monocromático.webp",
+    disponible: true
+  },
+  {
+    id: 236,
+    nombre: "Better Call Saul – Saul Goodman",
+    descripcion: "Saul Goodman en pose con manos arriba, formato horizontal.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Better Call Saul - Saul Goodman en pose con manos arriba en formato horizontal 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Better Call Saul - Saul Goodman en pose con manos arriba en formato horizontal.webp",
+    disponible: true
+  },
+  {
+    id: 237,
+    nombre: "Bleach – Ichigo Kurosaki",
+    descripcion: "Ichigo Kurosaki con máscara hollow y sol carmesí entre ruinas.",
+    categoria: "anime",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Bleach -Ichigo Kurosaki -Ruinas con máscara hollow y sol carmesí 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Bleach -Ichigo Kurosaki -Ruinas con máscara hollow y sol carmesí.webp",
+    disponible: true
+  },
+  {
+    id: 238,
+    nombre: "Brida carmesí – Perfil ecuestre",
+    descripcion: "Perfil ecuestre en estudio, brida carmesí.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Brida carmesí – Perfil ecuestre en estudio 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Brida carmesí – Perfil ecuestre en estudio.webp",
+    disponible: true
+  },
+  {
+    id: 239,
+    nombre: "Caballo de ajedrez",
+    descripcion: "Sombra de guerrero a caballo sobre fondo gris.",
+    categoria: "ajedrez",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Caballo de ajedrez - Sombra de guerrero a caballo sobre fondo gris_mockup 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Caballo de ajedrez - Sombra de guerrero a caballo sobre fondo gris_mockup.webp",
+    disponible: true
+  },
+  {
+    id: 240,
+    nombre: "Caballo vendado",
+    descripcion: "Caballo vendado, horizonte de niebla roja.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Caballo vendado – Horizonte de niebla roja 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Caballo vendado – Horizonte de niebla roja.webp",
+    disponible: true
+  },
+  {
+    id: 241,
+    nombre: "Cielo turquesa",
+    descripcion: "Cielo turquesa, impulso hacia las nubes.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Cielo turquesa – Impulso hacia las nubes 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Cielo turquesa – Impulso hacia las nubes.webp",
+    disponible: true
+  },
+  {
+    id: 242,
+    nombre: "Cometa al viento",
+    descripcion: "Cometa al viento, sombras sobre cal.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Cometa al viento – Sombras sobre cal 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Cometa al viento – Sombras sobre cal.webp",
+    disponible: true
+  },
+  {
+    id: 243,
+    nombre: "Maradona – Saludo y beso en el Bosque",
+    descripcion: "Diego Maradona saluda y besa en el Bosque con la campera de Gimnasia.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Diego Maradona - Saludo y beso en el Bosque con campera de Gimnasia_mockup 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Diego Maradona - Saludo y beso en el Bosque con campera de Gimnasia_mockup.webp",
+    disponible: true
+  },
+  {
+    id: 244,
+    nombre: "Dragon Ball – Vegeta",
+    descripcion: "Vegeta mirando hacia la lluvia bajo cielo tormentoso.",
+    categoria: "anime",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Dragon Ball - egeta - Mirando hacia la lluvia bajo cielo tormentoso 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Dragon Ball - egeta - Mirando hacia la lluvia bajo cielo tormentoso.webp",
+    disponible: true
+  },
+  {
+    id: 245,
+    nombre: "El Resplandor – Wendy Torrance",
+    descripcion: "Wendy Torrance tras la puerta rota en tonos azules.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/El Resplandor - Wendy Torrance tras la puerta rota en tonos azules 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/El Resplandor - Wendy Torrance tras la puerta rota en tonos azules.webp",
+    disponible: true
+  },
+  {
+    id: 246,
+    nombre: "Elefantes – Encuentro de trompas",
+    descripcion: "Encuentro de trompas de elefantes.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Elefantes – Encuentro de trompas 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Elefantes – Encuentro de trompas.webp",
+    disponible: true
+  },
+  {
+    id: 247,
+    nombre: "Escalera brutalista",
+    descripcion: "Perspectiva en vacío de escalera brutalista.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Escalera brutalista – Perspectiva en el vacío 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Escalera brutalista – Perspectiva en el vacío.webp",
+    disponible: true
+  },
+  {
+    id: 248,
+    nombre: "Estadio Juan Carmelo Zerillo – Panorámica",
+    descripcion: "Panorámica del Estadio Juan Carmelo Zerillo con cielo despejado y humo azul.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Estadio Juan Carmelo Zerillo - Panorámica con cielo despejado y humo azul_mockup 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Estadio Juan Carmelo Zerillo - Panorámica con cielo despejado y humo azul_mockup.webp",
+    disponible: true
+  },
+  {
+    id: 249,
+    nombre: "Estadio Juan Carmelo Zerillo – Vista aérea",
+    descripcion: "Vista aérea del Estadio Juan Carmelo Zerillo con humo azul y blanco.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Estadio Juan Carmelo Zerillo - Vista aérea con humo azul y blanco 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Estadio Juan Carmelo Zerillo - Vista aérea con humo azul y blanco.webp",
+    disponible: true
+  },
+  {
+    id: 250,
+    nombre: "Evangelion – Lilith",
+    descripcion: "Lilith sobre cruz roja con lanza y tipografía Evangelion.",
+    categoria: "anime",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Evangelion -Lilith - Póster sobre cruz roja con lanza y tipografía Evangelion 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Evangelion -Lilith - Póster sobre cruz roja con lanza y tipografía Evangelion.webp",
+    disponible: true
+  },
+  {
+    id: 251,
+    nombre: "Imagen generada",
+    descripcion: "Imagen generada por IA.",
+    categoria: "otros",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Gemini_Generated_Image_89fc05997228ac32.webp",
+    imagenSecundaria: "img/optimizadas/productos/Gemini_Generated_Image_89fc05997228ac32.webp",
+    disponible: true
+  },
+  {
+    id: 252,
+    nombre: "Gimnasia – Detalle de escudo",
+    descripcion: "Detalle de escudo bordado en camiseta azul y blanca de Gimnasia.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Gimnasia - Detalle de escudo bordado en camiseta azul y blanca 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Gimnasia - Detalle de escudo bordado en camiseta azul y blanca.webp",
+    disponible: true
+  },
+  {
+    id: 253,
+    nombre: "Gimnasia – Hinchada Lobo",
+    descripcion: "Hinchada Lobo de Gimnasia.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Gimnasia - Hinchada lobo.webp",
+    imagenSecundaria: "img/optimizadas/productos/Gimnasia - Hinchada lobo.webp",
+    disponible: true
+  },
+  {
+    id: 254,
+    nombre: "Gimnasia – Hinchada y lobo",
+    descripcion: "Hinchada y lobo de Gimnasia.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Gimnasia - Hinchada y lobo3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Gimnasia - Hinchada y lobo3.webp",
+    disponible: true
+  },
+  {
+    id: 255,
+    nombre: "Grilla urbana",
+    descripcion: "Silueta en contrapicado sobre grilla urbana.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Grilla urbana – Silueta en contrapicado 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Grilla urbana – Silueta en contrapicado.webp",
+    disponible: true
+  },
+  {
+    id: 256,
+    nombre: "Figura femenina y gacela",
+    descripcion: "Ilustración editorial: figura femenina y gacela en tonos terracota.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Ilustración editorial - Figura femenina y gacela en tonos terracota 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Ilustración editorial - Figura femenina y gacela en tonos terracota.webp",
+    disponible: true
+  },
+  {
+    id: 257,
+    nombre: "Gimnasia – Hinchada y bandera del Lobo",
+    descripcion: "Hinchada y bandera del Lobo detrás del arco.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/imnasia - Hinchada y bandera del Lobo detrás del arco 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/imnasia - Hinchada y bandera del Lobo detrás del arco.webp",
+    disponible: true
+  },
+  {
+    id: 258,
+    nombre: "Jaula y libertad",
+    descripcion: "Contraste en blanco y negro: jaula y libertad.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Jaula y libertad – Contraste en blanco y negro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Jaula y libertad – Contraste en blanco y negro.webp",
+    disponible: true
+  },
+  {
+    id: 259,
+    nombre: "Lechuza común",
+    descripcion: "Plumas de lechuza común en contraluz.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Lechuza común – Plumas en contraluz 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Lechuza común – Plumas en contraluz.webp",
+    disponible: true
+  },
+  {
+    id: 260,
+    nombre: "Léon – Póster minimalista",
+    descripcion: "Póster minimalista en crema con silueta roja.",
+    categoria: "cine",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Leon - Póster minimalista en crema con silueta roja 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Leon - Póster minimalista en crema con silueta roja.webp",
+    disponible: true
+  },
+  {
+    id: 261,
+    nombre: "Leopardo – Descenso en espiral",
+    descripcion: "Descenso en espiral del leopardo.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Leopardo – Descenso en espiral 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Leopardo – Descenso en espiral.webp",
+    disponible: true
+  },
+  {
+    id: 262,
+    nombre: "Arco de piedra con luna llena",
+    descripcion: "Arco de piedra iluminado con luna llena.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Paisaje natural - Arco de piedra iluminado con luna llena 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Paisaje natural - Arco de piedra iluminado con luna llena.webp",
+    disponible: true
+  },
+  {
+    id: 263,
+    nombre: "Pura sangre negro",
+    descripcion: "Retrato sobre carmín de pura sangre negro.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Pura sangre negro – Retrato sobre carmín 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Pura sangre negro – Retrato sobre carmín.webp",
+    disponible: true
+  },
+  {
+    id: 264,
+    nombre: "Perfil con turbante estampado",
+    descripcion: "Retrato artístico: perfil con turbante estampado y sol ocre.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Retrato artístico - Perfil con turbante estampado y sol ocre 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Retrato artístico - Perfil con turbante estampado y sol ocre.webp",
+    disponible: true
+  },
+  {
+    id: 265,
+    nombre: "Rostro con serpiente blanca",
+    descripcion: "Retrato conceptual: rostro con serpiente blanca y pecas.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Retrato conceptual - Rostro con serpiente blanca y pecas 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Retrato conceptual - Rostro con serpiente blanca y pecas.webp",
+    disponible: true
+  },
+  {
+    id: 266,
+    nombre: "Retrato cromático",
+    descripcion: "Iluminación azul y dorada sobre fondo cobalto.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Retrato cromático - Iluminación azul y dorada sobre fondo cobalto 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Retrato cromático - Iluminación azul y dorada sobre fondo cobalto.webp",
+    disponible: true
+  },
+  {
+    id: 267,
+    nombre: "Retrato de perfil",
+    descripcion: "Doble exposición en blanco y negro con movimiento.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Retrato de perfil - Doble exposición en blanco y negro con movimiento 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Retrato de perfil - Doble exposición en blanco y negro con movimiento.webp",
+    disponible: true
+  },
+  {
+    id: 268,
+    nombre: "Rostrofemenino con luz naranja",
+    descripcion: "Retrato editorial: rostro femenino con barrido de luz naranja.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Retrato editorial - Rostro femenino con barrido de luz naranja 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Retrato editorial - Rostro femenino con barrido de luz naranja.webp",
+    disponible: true
+  },
+  {
+    id: 269,
+    nombre: "Retrato en movimiento - Mirada fragmentada en blanco y negro",
+    descripcion: "Retrato en movimiento: mirada fragmentada en blanco y negro.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Retrato en movimiento - Mirada fragmentada en blanco y negro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Retrato en movimiento - Mirada fragmentada en blanco y negro.webp",
+    disponible: true
+  },
+  {
+    id: 270,
+    nombre: "Retrato lumínico",
+    descripcion: "Proyección geométrica de puntos y líneas sobre rostro.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Retrato lumínico - Proyección geométrica de puntos y líneas sobre rostro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Retrato lumínico - Proyección geométrica de puntos y líneas sobre rostro.webp",
+    disponible: true
+  },
+  {
+    id: 271,
+    nombre: "Retrato urbano",
+    descripcion: "Gafas reflectantes bajo cúpula geométrica en blanco y negro.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Retrato urbano - Gafas reflectantes bajo cúpula geométrica en blanco y negro 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Retrato urbano - Gafas reflectantes bajo cúpula geométrica en blanco y negro.webp",
+    disponible: true
+  },
+  {
+    id: 272,
+    nombre: "Sede Gimnasia y Esgrima La Plata",
+    descripcion: "Fachada y escudo de la Sede Gimnasia y Esgrima La Plata con bandera al viento.",
+    categoria: "futbol",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Sede Gimnasia y Esgrima La Plata - Fachada y escudo con bandera al viento_mockup 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Sede Gimnasia y Esgrima La Plata - Fachada y escudo con bandera al viento_mockup.webp",
+    disponible: true
+  },
+  {
+    id: 273,
+    nombre: "Vacas holando",
+    descripcion: "Mirada tras el poste de vacas holando.",
+    categoria: "arte",
+    variantes: [VARIANTES.plastico, VARIANTES.enchapado],
+    imagenPrincipal: "img/optimizadas/productos/Vacas holando – Mirada tras el poste 3.webp",
+    imagenSecundaria: "img/optimizadas/productos/Vacas holando – Mirada tras el poste.webp",
+    disponible: true
   }
 ];
 

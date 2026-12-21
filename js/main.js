@@ -54,7 +54,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const CATEGORIAS_LABELS = {
     'cine-musica': 'Música',
     'cine':        'Cine',
-    'otros':       'Anime',
+    'anime':       'Anime',
+    'otros':       'Otros',
     'ajedrez':     'Ajedrez',
     'futbol':      'Fútbol',
     'f1':          'F1',
@@ -828,6 +829,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const productosVisibles = productosFiltrados.slice(0, cantidadActual);
     const botonVerMas = document.getElementById('catalogoVerMas');
     const progresoCatalogo = document.getElementById('catalogoProgreso');
+    const totalCatalogo = document.getElementById('catalogoTotal');
 
     if (productosFiltrados.length === 0 && !mostrarPersonalizada) {
       grid.innerHTML = `
@@ -839,6 +841,7 @@ document.addEventListener('DOMContentLoaded', () => {
       `;
       botonVerMas.hidden = true;
       progresoCatalogo.textContent = '';
+      totalCatalogo.textContent = `${PRODUCTOS.length} diseños publicados`;
       return;
     }
 
@@ -854,6 +857,7 @@ document.addEventListener('DOMContentLoaded', () => {
     progresoCatalogo.textContent = quedanMas
       ? `Mostrando ${cantidadActual} de ${productosFiltrados.length} productos`
       : `Mostrando ${productosFiltrados.length} productos`;
+    totalCatalogo.textContent = `${PRODUCTOS.length} diseños publicados`;
 
     requestAnimationFrame(() => {
       grid.querySelectorAll('.fade-in').forEach((el, i) => {

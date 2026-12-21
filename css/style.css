@@ -800,6 +800,16 @@ ul {
   text-transform: uppercase;
 }
 
+.catalogo-total {
+  min-height: 18px;
+  color: var(--negro);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
 /* --- Tarjeta de Producto --- */
 .producto-card {
   display: flex;
